@@ -87,6 +87,7 @@ html[lang="en"] .brand-en{letter-spacing:.18em}
 html[lang="en"] .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:10.5px}
 .h1{
   margin:0 0 22px;
+  text-wrap:balance;
   font-size:clamp(32px,5.6vw,64px);
   font-weight:800;
   line-height:1.16;
@@ -129,7 +130,7 @@ html[lang="en"] .h1{line-height:1.02;letter-spacing:-.025em;max-width:17ch;font-
 .sec-night .eyebrow{color:var(--teal-light)}
 .sec-night .eyebrow .n{color:var(--teal-light)}
 .sec-head{max-width:760px}
-.h2{margin:0 0 16px;font-size:clamp(25px,5vw,44px);font-weight:700;line-height:1.24;letter-spacing:0}
+.h2{text-wrap:balance;margin:0 0 16px;font-size:clamp(25px,5vw,44px);font-weight:700;line-height:1.24;letter-spacing:0}
 html[lang="en"] .h2{line-height:1.12;letter-spacing:-.02em}
 .sub{margin:0;font-size:15.5px;line-height:1.95;color:var(--slate);max-width:62ch}
 .sec-night .sub{color:var(--slate-navy)}
@@ -221,11 +222,12 @@ html[dir="rtl"] .c-value.ltr{direction:ltr}
   .head-cta:hover{background:transparent;color:var(--navy)}
   .hero-grid{grid-template-columns:1.12fr .88fr}
   .portrait{justify-self:end}
-  .about-grid{grid-template-columns:.9fr 1.1fr}
+  .about-grid{grid-template-columns:1.1fr .9fr}
   .path{grid-template-columns:repeat(4,minmax(0,1fr))}
   .path-item{padding-inline:20px 18px!important}
   .path-item:first-child{padding-inline-start:0!important}
-  .sbd-in{grid-template-columns:1fr .85fr}
+  .sbd-in{grid-template-columns:1.05fr .95fr}
+  .sbd-list{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:26px}
 }
 @media(min-width:1000px){
   .head-in{min-height:82px}
