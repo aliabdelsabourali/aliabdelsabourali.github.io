@@ -49,7 +49,7 @@
     "s3.mba.t": "Business development",
     "s3.mba.s": "Maritime Academy",
     "s3.dba.t": "Business administration",
-    "s3.dba.s": "In progress, less than a year left",
+    "s3.dba.s": "Less than a year left",
     "s3.dba.tag": "In progress",
 
     "s4.eyebrow": "The company",

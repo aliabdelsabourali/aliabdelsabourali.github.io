@@ -87,7 +87,7 @@ html[lang="en"] .brand-en{letter-spacing:.18em}
 html[lang="en"] .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:10.5px}
 .h1{
   margin:0 0 22px;
-  font-size:clamp(34px,7.6vw,74px);
+  font-size:clamp(32px,5.6vw,64px);
   font-weight:800;
   line-height:1.16;
   letter-spacing:0;
@@ -159,11 +159,11 @@ html[lang="en"] .h2{line-height:1.12;letter-spacing:-.02em}
 .cred-k{margin:0;font-family:var(--en);font-size:clamp(34px,6vw,54px);font-weight:800;line-height:.9;letter-spacing:-.04em;color:var(--navy)}
 .cred-t{margin:10px 0 0;font-size:18px;font-weight:700;line-height:1.4}
 .cred-s{margin:2px 0 0;font-size:14px;line-height:1.8;color:var(--slate)}
-.cred-tag{display:inline-flex;align-items:center;min-height:24px;margin-top:10px;padding-inline:9px;border:1px solid var(--teal);color:var(--teal-ink);font-size:11px;font-weight:700;letter-spacing:.04em}
+.cred-tag{justify-self:start;display:inline-flex;align-items:center;min-height:24px;margin-top:10px;padding-inline:9px;border:1px solid var(--teal);color:var(--teal-ink);font-size:11px;font-weight:700;letter-spacing:.04em}
 
 /* sbd band */
 .sbd{position:relative;background:var(--night);color:var(--limestone);overflow:hidden}
-.sbd::before{content:"";position:absolute;inset:0;background-image:linear-gradient(to right,var(--hair-light) 1px,transparent 1px);background-size:calc(100% / 3) 100%;opacity:.35;pointer-events:none}
+.sbd::before{content:"";position:absolute;inset:0;background-image:linear-gradient(to right,var(--hair-light) 1px,transparent 1px);background-size:calc(100% / 3) 100%;opacity:.2;pointer-events:none}
 .sbd-in{position:relative;display:grid;gap:clamp(26px,4vw,56px);align-items:end}
 .sbd-kicker{margin:0 0 14px;font-family:var(--en);font-size:clamp(30px,5.4vw,46px);font-weight:800;line-height:1;letter-spacing:-.03em;color:var(--limestone)}
 .sbd-list{margin:0;padding:0;list-style:none;display:grid;border-top:1px solid var(--hair-light)}
@@ -213,7 +213,7 @@ html[dir="rtl"] .c-value.ltr{direction:ltr}
   .cred{padding-inline-end:26px}
   .cred+.cred{border-inline-start:1px solid var(--hair);padding-inline-start:26px}
   .c-row{grid-template-columns:220px 1fr;gap:0 24px}
-  .c-value{justify-self:start;text-align:start}
+  .c-value{justify-self:end;text-align:end}
 }
 @media(min-width:860px){
   .nav{display:flex}
