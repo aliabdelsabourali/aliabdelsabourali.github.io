@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اختبار تدريب المبيعات | SBD Consulting</title>
+<meta name="description" content="اختبار قصير من ١٠ أسئلة لفريق تدريب المبيعات من SBD Consulting.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B2A4A">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Alexandria;src:url("../assets/fonts/alexandria-arabic-400-4HF7F2LT.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Alexandria;src:url("../assets/fonts/alexandria-latin-400-LAGZBPKL.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Alexandria;src:url("../assets/fonts/alexandria-arabic-700-K2Q2D2RF.woff2") format("woff2");font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Alexandria;src:url("../assets/fonts/alexandria-latin-700-3C2FNEIP.woff2") format("woff2");font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Alexandria;src:url("../assets/fonts/alexandria-arabic-800-OJBYCD3X.woff2") format("woff2");font-weight:800;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Alexandria;src:url("../assets/fonts/alexandria-latin-800-IWQGFYHI.woff2") format("woff2");font-weight:800;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+:root{--navy:#0B2A4A;--night:#061A30;--teal:#0E9187;--teal-ink:#0A6F69;--teal-light:#6FD8CC;--stone:#EFEAE1;--sand:#DCD3C4;--slate:#4C5A69}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;background:var(--stone);color:var(--navy);font-family:Alexandria,Tahoma,sans-serif;line-height:1.7;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--sand)}
+.top img{height:44px;width:auto;display:block}
+.top span{font-size:14px;color:var(--slate)}
+main{flex:1;width:100%;max-width:680px;margin:0 auto;padding:32px 24px 48px}
+.eyebrow{font-size:14px;font-weight:700;color:var(--teal-ink);margin:0 0 8px}
+h1{font-size:34px;font-weight:800;line-height:1.35;margin:0 0 12px}
+h2{font-size:24px;font-weight:700;line-height:1.5;margin:0 0 24px}
+p{margin:0 0 16px;font-size:17px}
+.muted{color:var(--slate)}
+label{display:block;font-weight:700;font-size:15px;margin:20px 0 8px}
+input[type=text],input[type=tel]{width:100%;font:inherit;font-size:17px;padding:14px 16px;border:2px solid var(--sand);background:#FBF9F5;color:var(--navy);border-radius:0;outline:none}
+input:focus{border-color:var(--teal)}
+.hint{font-size:13px;color:var(--slate);margin-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:inherit;font-weight:700;font-size:17px;padding:14px 28px;border:0;border-radius:0;background:var(--navy);color:var(--stone);cursor:pointer;text-decoration:none;min-height:52px}
+.btn:hover{background:var(--night)}
+.btn[disabled]{opacity:.35;cursor:not-allowed}
+.btn.ghost{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+.btn.wa{background:var(--teal);color:#fff}
+.btn.wa:hover{background:var(--teal-ink)}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.err{color:#A3301E;font-size:14px;margin-top:8px;min-height:20px}
+.bar{height:6px;background:var(--sand);margin:0 0 28px}
+.bar i{display:block;height:100%;background:var(--teal);transition:width .3s}
+.count{font-size:14px;font-weight:700;color:var(--teal-ink);margin:0 0 10px}
+.opts{display:flex;flex-direction:column;gap:12px}
+.opt{display:flex;gap:14px;align-items:flex-start;text-align:right;font:inherit;font-size:17px;line-height:1.6;padding:16px 18px;border:2px solid var(--sand);background:#FBF9F5;color:var(--navy);cursor:pointer;border-radius:0;width:100%}
+.opt:hover{border-color:var(--slate)}
+.opt b{flex:none;width:30px;height:30px;display:grid;place-items:center;border:2px solid var(--sand);font-size:15px}
+.opt.on{border-color:var(--teal);background:#E3F2EF}
+.opt.on b{background:var(--teal);border-color:var(--teal);color:#fff}
+.steps{display:flex;align-items:flex-end;gap:6px;height:72px;margin:0 0 24px}
+.steps i{width:24px;background:var(--navy)}
+.steps i:nth-child(1){height:45%}.steps i:nth-child(2){height:74%}.steps i:nth-child(3){height:100%;background:var(--teal)}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;direction:ltr;text-align:left;word-break:break-all;background:#FBF9F5;border:1px dashed var(--sand);padding:12px;color:var(--slate);margin:16px 0 0}
+.hidden{display:none}
+footer{text-align:center;font-size:13px;color:var(--slate);padding:20px}
+@media (max-width:520px){h1{font-size:28px}h2{font-size:21px}.btn{width:100%}}
+.score{display:flex;align-items:baseline;gap:12px;margin:8px 0 4px}
+.score .big{font-size:88px;font-weight:800;line-height:1;color:var(--teal)}
+.score .of{font-size:22px;font-weight:700;color:var(--slate)}
+.verdict{display:inline-block;font-weight:800;font-size:16px;padding:6px 14px;margin:8px 0 20px}
+.verdict.pass{background:var(--teal);color:#fff}
+.verdict.retry{background:var(--navy);color:var(--stone)}
+.meter{position:relative;height:12px;background:var(--sand);margin:8px 0 6px}
+.meter i{display:block;height:100%;background:var(--teal)}
+.meter s{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--navy);right:75%}
+.meter-l{display:flex;justify-content:space-between;font-size:13px;color:var(--slate);margin-bottom:24px}
+.review{list-style:none;padding:0;margin:0}
+.review li{border-top:2px solid var(--sand);padding:14px 0}
+.review li b{display:block;font-size:16px;margin-bottom:4px}
+.review li span{font-size:15px;color:var(--slate)}
+.sent{font-size:13px;color:var(--slate);margin-top:20px}
+.retry-n{font-size:14px;color:var(--slate)}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="./sbd-logo.svg" alt="SBD Consulting">
+  <span>تدريب المبيعات</span>
+</header>
+
+<main>
+  <section id="start">
+    <div class="steps" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="eyebrow">اختبار ختام التدريب</p>
+    <h1>اختبر نفسك في ١٠ أسئلة</h1>
+    <p class="muted">الأسئلة عن اللي اتعلمناه في الأيام التلاتة. اختار إجابة واحدة لكل سؤال، ومفيش وقت محدد.</p>
+    <p class="muted">النجاح من ٧٥٪ يعني ٨ إجابات صح من ١٠. لو ماوصلتش، هتشوف تراجع إيه وتعيد الاختبار لحد ما تعدّي.</p>
+    <label for="name">اسمك بالكامل</label>
+    <input type="text" id="name" autocomplete="name" placeholder="مثال: يوسف أحمد">
+    <label for="phone">رقم الواتساب بتاعك</label>
+    <input type="tel" id="phone" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx">
+    <div class="err" id="startErr"></div>
+    <div class="row"><button class="btn" id="go">ابدأ الاختبار</button></div>
+  </section>
+
+  <section id="quiz" class="hidden">
+    <div class="bar"><i id="barFill" style="width:0"></i></div>
+    <p class="count" id="count"></p>
+    <h2 id="qText"></h2>
+    <div class="opts" id="opts"></div>
+    <div class="row">
+      <button class="btn" id="next" disabled>التالي</button>
+      <button class="btn ghost" id="back">السابق</button>
+    </div>
+  </section>
+
+  <section id="result" class="hidden">
+    <p class="eyebrow" id="rEyebrow">نتيجتك</p>
+    <h1 id="rTitle"></h1>
+    <div class="score"><span class="big" id="rScore"></span><span class="of">من ١٠</span></div>
+    <span class="verdict" id="rVerdict"></span>
+    <div class="meter"><i id="rMeter"></i><s></s></div>
+    <div class="meter-l"><span>٠٪</span><span>النجاح ٧٥٪</span><span>١٠٠٪</span></div>
+    <p id="rMsg"></p>
+    <div id="rReviewWrap">
+      <h2 style="margin-top:28px">راجع النقط دي</h2>
+      <ul class="review" id="rReview"></ul>
+    </div>
+    <div class="row" id="rActions"></div>
+    <p class="retry-n" id="rAttempt"></p>
+    <p class="sent" id="rSent"></p>
+  </section>
+</main>
+
+<footer>SBD Consulting  الشركة كلها تصعد</footer>
+
+<script>
+(function(){
+  var EMAIL = "sbdconsultingco@gmail.com";
+  var WA_NUMBER = "201122403998";
+  var PASS = 8;
+  var Q = [
+    {t:"تعريف البيع", q:"أنهي تعريف هو الأدق للبيع؟", o:["إنك تقنع أي حد يشتري أي حاجة","إنك تساعد حد ياخد قرار صح لمشكلة حقيقية عنده","إنك تشرح مواصفات المنتج بالتفصيل","إنك تقفل أكبر عدد صفقات في أقل وقت"], tip:"البيع مساعدة مش إقناع. افتكر التعريف اللي مشينا بيه التلات أيام."},
+    {t:"ليه الناس بتشتري", q:"الناس في الأغلب بتشتري عشان إيه؟", o:["عشان المنتج أرخص حاجة في السوق","عشان البياع بيتكلم حلو","عشان الإعلان كان كبير","عشان تهرب من ألم أو توصل لمكسب"], tip:"العميل مش بيشتري منتج، بيشتري نتيجة في حياته."},
+    {t:"البياع المستشار", q:"البياع المستشار يعمل إيه لما العميل يرفض؟", o:["يضغط أكتر لحد ما العميل يوافق","يقلل السعر على طول","يحاول يفهم سبب الرفض","يقفل ويكلم عميل غيره"], tip:"ارجع لجدول البياع التقليدي والمستشار. المستشار هدفه يفهم مش يكسب الجولة."},
+    {t:"مراحل البيع", q:"يوسف قعد يشرح المنتج ١٠ دقايق والعميل قاله ابعتلي على الواتساب. إيه الغلطة الأساسية؟", o:["قفز لعرض المنتج قبل ما يفهم احتياج العميل","مكانش حافظ المواصفات كويس","اتصل في ميعاد مش مناسب","صوته كان واطي"], tip:"افتكر مراحل البيع الست. يوسف نط على مرحلة وساب اللي قبلها."},
+    {t:"الأسئلة المفتوحة", q:"أنهي سؤال من دول سؤال مفتوح؟", o:["حضرتك عندك مشكلة في المبيعات؟","السعر مناسب لحضرتك؟","إزاي بتتابعوا العملاء عندكم دلوقتي؟","هتقرر النهاردة؟"], tip:"السؤال المفتوح مايتجاوبش بآه أو لأ، وغالبا بيبدأ بإزاي أو إيه أو احكيلي."},
+    {t:"سلم الاكتشاف", q:"إيه الترتيب الصح لسلم الاكتشاف؟", o:["المشكلة ثم الحل ثم السعر ثم الإغلاق","الوضع الحالي ثم المشكلة ثم أثرها ثم الصورة المثالية","الصورة المثالية ثم السعر ثم المشكلة ثم الوضع الحالي","السعر ثم المميزات ثم المشكلة ثم الإغلاق"], tip:"السلم بيبدأ من الحاضر وبيطلع لحد الحلم، والسعر مش في السلم أصلا."},
+    {t:"عرض الحل بالقيمة", q:"في جدول الميزة والفايدة والقيمة، أنهي جزء بيقنع العميل أكتر؟", o:["الميزة لأنها بتوصف المنتج","الفايدة العامة اللي أي حد بياخدها","السعر بعد الخصم","القيمة ليه هو مربوطة بالمشكلة اللي قالها بنفسه"], tip:"العمود التالت هو اللي بيتكتب من كلام العميل نفسه في الاكتشاف."},
+    {t:"التعامل مع الاعتراضات", q:"العميل قالك غالي قوي. إيه أول خطوة صح؟", o:["تسمعه وتقوله فاهمك وتسأله غالي مقارنة بإيه","تعرض عليه خصم على طول","تدافع عن السعر وتشرح ليه يستاهل","تقوله فكر براحتك وكلمني"], tip:"افتكر الخطوات الأربعة: اسمع، اعترف، استكشف، وبعدين رد."},
+    {t:"الإغلاق", q:"سألت العميل سؤال الإغلاق. تعمل إيه بعدها على طول؟", o:["تكمل شرح باقي المميزات","تعرض خصم عشان تشجعه","تسكت وتسيب العميل يرد","تعيد السؤال بصيغة تانية بسرعة"], tip:"أصعب خمس ثواني في البيع هي اللي بعد سؤال الإغلاق."},
+    {t:"المتابعة", q:"إيه أحسن رسالة متابعة بعد يومين أو تلاتة من المكالمة؟", o:["أخبارك إيه، لسه بتفكر؟","رسالة فيها معلومة أو مثال يخص مشكلته","نفس العرض تاني بخط عريض","مكالمة كل يوم لحد ما يرد"], tip:"كل متابعة لازم تضيف حاجة للعميل، مش مجرد سؤال عن أخباره."}
+  ];
+  var K = [6,4,7,7,5,4,4,7,7,6];
+  function correct(i){return K[i] ^ (i % 3 === 0 ? 7 : i % 3 === 1 ? 7 : 5)}
+  var LETTERS = ["أ","ب","ج","د"], AR = "٠١٢٣٤٥٦٧٨٩";
+  var $ = function(id){return document.getElementById(id)};
+  function ar(n){return String(n).replace(/\d/g,function(d){return AR[d]})}
+  var who = {n:"",p:""}, ans, order, cur, attempt = 0, startedAt, history = [];
+
+  function toLatinDigits(s){return s.replace(/[٠-٩]/g,function(d){return AR.indexOf(d)}).replace(/[۰-۹]/g,function(d){return "۰۱۲۳۴۵۶۷۸۹".indexOf(d)})}
+  function normPhone(s){s=toLatinDigits(s).replace(/\D/g,"");if(s.indexOf("00")===0)s=s.slice(2);if(s.indexOf("0")===0)s="20"+s.slice(1);return s}
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  function store(){try{localStorage.setItem("sbd-quiz-"+who.p,JSON.stringify({a:attempt,h:history}))}catch(e){}}
+  function restore(){try{var d=JSON.parse(localStorage.getItem("sbd-quiz-"+who.p)||"null");if(d){attempt=d.a||0;history=d.h||[]}}catch(e){}}
+
+  $("go").onclick = function(){
+    var n = $("name").value.trim(), p = normPhone($("phone").value);
+    if(n.length < 3){$("startErr").textContent = "اكتب اسمك بالكامل";return}
+    if(p.length < 11){$("startErr").textContent = "اكتب رقم واتساب صحيح";return}
+    who = {n:n,p:p}; restore(); begin();
+  };
+
+  function begin(){
+    attempt++; cur = 0; ans = new Array(Q.length).fill(-1); startedAt = Date.now();
+    order = Q.map(function(q){return shuffle([0,1,2,3])});
+    ["start","result"].forEach(function(id){$(id).classList.add("hidden")});
+    $("quiz").classList.remove("hidden"); render();
+  }
+
+  function render(){
+    var item = Q[cur];
+    $("count").textContent = "سؤال " + ar(cur+1) + " من " + ar(Q.length) + (attempt > 1 ? "  المحاولة " + ar(attempt) : "");
+    $("barFill").style.width = (cur/Q.length*100) + "%";
+    $("qText").textContent = item.q;
+    var box = $("opts"); box.innerHTML = "";
+    order[cur].forEach(function(orig,pos){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt" + (ans[cur]===orig ? " on" : "");
+      var l = document.createElement("b"); l.textContent = LETTERS[pos];
+      var s = document.createElement("span"); s.textContent = item.o[orig];
+      b.appendChild(l); b.appendChild(s);
+      b.onclick = function(){ans[cur]=orig; render()};
+      box.appendChild(b);
+    });
+    $("next").disabled = ans[cur] < 0;
+    $("next").textContent = cur === Q.length-1 ? "شوف نتيجتي" : "التالي";
+    $("back").style.visibility = cur === 0 ? "hidden" : "visible";
+    window.scrollTo(0,0);
+  }
+  $("next").onclick = function(){ if(ans[cur]<0) return; if(cur < Q.length-1){cur++; render()} else finish() };
+  $("back").onclick = function(){ if(cur>0){cur--; render()} };
+
+  function finish(){
+    var wrong = [], score = 0;
+    Q.forEach(function(q,i){ if(ans[i]===correct(i)) score++; else wrong.push(i) });
+    var secs = Math.round((Date.now()-startedAt)/1000);
+    history.push({s:score, sec:secs, w:wrong});
+    store();
+    var pass = score >= PASS, pct = score*10;
+    var first = who.n.split(" ")[0];
+
+    $("quiz").classList.add("hidden"); $("result").classList.remove("hidden");
+    $("rScore").textContent = ar(score);
+    $("rMeter").style.width = pct + "%";
+    $("rAttempt").textContent = "المحاولة رقم " + ar(attempt);
+    var v = $("rVerdict"), acts = $("rActions"); acts.innerHTML = "";
+    if(pass){
+      $("rTitle").textContent = "مبروك يا " + first;
+      v.className = "verdict pass"; v.textContent = "ناجح  " + ar(pct) + "٪";
+      $("rMsg").textContent = score === 10 ? "جاوبت كل الأسئلة صح. إنت جاهز تبدأ شغل حقيقي." : "عدّيت الاختبار. راجع النقط اللي تحت عشان توصل للدرجة الكاملة.";
+    }else{
+      $("rTitle").textContent = "قربت يا " + first;
+      v.className = "verdict retry"; v.textContent = ar(pct) + "٪  محتاج ٨٠٪ على الأقل";
+      $("rMsg").textContent = "راجع النقط دي، وبعدين اعمل الاختبار تاني. الإجابات هتتلخبط في ترتيبها، فركز في الفكرة مش في الحرف.";
+      var r = document.createElement("button"); r.className = "btn"; r.textContent = "راجعت وعايز أعيد الاختبار"; r.onclick = begin; acts.appendChild(r);
+    }
+    var list = $("rReview"); list.innerHTML = "";
+    $("rReviewWrap").style.display = wrong.length ? "" : "none";
+    wrong.forEach(function(i){
+      var li = document.createElement("li");
+      var b = document.createElement("b"); b.textContent = Q[i].t;
+      var s = document.createElement("span"); s.textContent = Q[i].tip;
+      li.appendChild(b); li.appendChild(s); list.appendChild(li);
+    });
+    window.scrollTo(0,0);
+    send(score, secs, wrong, pass);
+  }
+
+  function send(score, secs, wrong, pass){
+    var detail = Q.map(function(q,i){ return ar(i+1) + "  " + q.t + "  " + (wrong.indexOf(i)<0 ? "صح" : "غلط") }).join("\n");
+    var firstTry = history[0];
+    var data = {
+      "_subject": "نتيجة اختبار المبيعات  " + who.n + "  " + score + " من 10",
+      "_template": "table",
+      "_captcha": "false",
+      "الاسم": who.n,
+      "الواتساب": "+" + who.p,
+      "المحاولة": attempt,
+      "الدرجة": score + " من 10",
+      "النسبة": (score*10) + "%",
+      "النتيجة": pass ? "ناجح" : "لسه ماعداش",
+      "درجة أول محاولة": firstTry.s + " من 10",
+      "الوقت بالدقايق": (secs/60).toFixed(1),
+      "محتاج يراجع": wrong.length ? wrong.map(function(i){return Q[i].t}).join(" و ") : "ولا حاجة",
+      "تفاصيل الأسئلة": detail,
+      "التاريخ": new Date().toLocaleString("en-GB",{timeZone:"Africa/Cairo"}),
+      "كود المتابعة": "SBDQ|" + who.p + "|" + attempt + "|" + score + "|" + firstTry.s + "|" + secs + "|" + ans.join("")
+    };
+    var el = $("rSent"); el.textContent = "بنبعت نتيجتك لعلي عبد الصبور";
+    fetch("https://formsubmit.co/ajax/" + EMAIL, {method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"}, body:JSON.stringify(data)})
+      .then(function(r){return r.json()})
+      .then(function(j){ if(j && String(j.success) === "true") el.textContent = "نتيجتك وصلت لعلي عبد الصبور"; else fallback(score) })
+      .catch(function(){ fallback(score) });
+  }
+  function fallback(score){
+    var text = "اختبار تدريب المبيعات\nالاسم " + who.n + "\nالمحاولة " + attempt + "\nالدرجة " + score + " من 10";
+    var el = $("rSent"); el.innerHTML = "";
+    el.appendChild(document.createTextNode("النتيجة ماوصلتش أوتوماتيك. "));
+    var a = document.createElement("a"); a.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text); a.target = "_blank"; a.rel = "noopener"; a.textContent = "ابعتها لعلي على الواتساب";
+    el.appendChild(a);
+  }
+})();
+</script>
+</body>
+</html>
