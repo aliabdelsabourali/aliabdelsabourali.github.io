@@ -45,6 +45,19 @@
   
   .bar .tag{font-size:12px;letter-spacing:.02em;color:var(--ink-soft);border:1px solid var(--line);padding:5px 9px;white-space:nowrap}
 
+  /* coach */
+  .coach{background:var(--navy);color:var(--stone);overflow:hidden}
+  .coach .wrap{padding-bottom:0;display:grid;grid-template-columns:1fr 42%;gap:12px;align-items:end}
+  .coach .txt{padding:26px 0 24px;min-width:0}
+  .coach .k{color:#6FD8CC;font-size:13px;font-weight:600;margin:0 0 6px}
+  .coach h2.nm{font-size:27px;line-height:1.25;margin:0 0 6px;color:#fff}
+  .coach .role{font-size:14.5px;margin:0 0 14px;color:#DCD3C4}
+  .coach ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+  .coach li{font-size:13.5px;line-height:1.55;padding-inline-start:16px;position:relative}
+  .coach li:before{content:"";position:absolute;inset-inline-start:0;top:.7em;width:8px;height:2px;background:#6FD8CC}
+  .coach .ph{align-self:end;display:block}
+  .coach .ph img{display:block;width:100%;height:auto}
+  @media(min-width:640px){.coach .wrap{grid-template-columns:1fr 230px;gap:28px}.coach h2.nm{font-size:34px}.coach .txt{padding:40px 0 36px}}
   /* hero */
   .hero{position:relative;background:var(--paper);border-bottom:1px solid var(--line);overflow:hidden}
   .hero:before{content:"";position:absolute;inset-inline-start:-40px;top:-60px;width:220px;height:2px;background:var(--teal);transform:rotate(-35deg);transform-origin:left center;opacity:.9}
@@ -158,6 +171,22 @@
   </div>
 </div>
 
+<section class="coach" aria-labelledby="coachName" style="padding-top:0">
+  <div class="wrap">
+    <div class="txt">
+      <p class="k">مين هيدرّب</p>
+      <h2 class="nm" id="coachName">د. علي عبد الصبور</h2>
+      <p class="role">مؤسس SBD Consulting</p>
+      <ul>
+        <li>أكتر من 20 سنة في السيلز والتسويق والتشغيل وإدارة الشركات.</li>
+        <li>بيطوّر فرق البيع والإدارات في شركات بمصر والشرق الأوسط وأفريقيا.</li>
+        <li>MBA، والمحتوى مبني على منهج MAPS اللي SBD بتشتغل بيه مع الشركات.</li>
+      </ul>
+    </div>
+    <div class="ph"><img src="assets/ali.webp" width="520" height="752" alt="د. علي عبد الصبور" /></div>
+  </div>
+</section>
+
 <header class="hero">
   <div class="wrap">
     <p class="eyebrow">أونلاين · الأربع 30 ديسمبر 2026</p>
@@ -212,13 +241,6 @@
         <li>شهادة إلكترونية عربي وإنجليزي بكود تحقق، بتصميم SBD وإمضاء المدرب.</li>
         <li>الشهادة بتستحقها لو حضرت 80% من الوقت على الأقل وعدّيت الاختبار القصير آخر اليوم.</li>
       </ul>
-    </div>
-  </section>
-
-  <section>
-    <h2>مين هيدرّب</h2>
-    <div class="card">
-      <p style="margin:0"><b>د. علي عبد الصبور</b>، مؤسس SBD Consulting، وأكتر من 20 سنة في البيع والإدارة. المحتوى مبني على منهج MAPS اللي SBD بتشتغل بيه مع شركاتها.</p>
     </div>
   </section>
 
