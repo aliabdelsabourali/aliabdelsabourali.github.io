@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>أصول السيلز من الصفر | تريننج SBD Consulting</title>
+<meta name="description" content="تريننج أونلاين يوم واحد من SBD Consulting: دورة البيع كاملة من أول عميل محتمل لحد الإغلاق، مع شهادة عربي وإنجليزي. الأربع 30 ديسمبر، من 4 لـ 9 مساءً." />
+<meta property="og:title" content="أصول السيلز من الصفر | SBD Consulting" />
+<meta property="og:description" content="يوم واحد، 5 ساعات، أونلاين. دورة البيع كاملة للمبتدئين، مع شهادة عربي وإنجليزي." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#0B2A4A" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#0B2A4A;
+    --teal:#0E9187;
+    --stone:#EFEAE1;
+    --paper:#FBF9F5;
+    --ink-soft:#3B4E63;
+    --line:#D9D1C3;
+    --danger:#A3301E;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--stone);
+    color:var(--navy);
+    font-family:"Alexandria","Segoe UI",system-ui,sans-serif;
+    font-weight:400;
+    line-height:1.7;
+    font-size:16px;
+  }
+  .latin{font-family:"Schibsted Grotesk","Alexandria",sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:0 18px 64px}
+  a{color:var(--navy);text-decoration:none}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+
+  /* top bar */
+  .bar{background:var(--paper);border-bottom:1px solid var(--line);padding:12px 0}
+  .bar .wrap{padding-bottom:0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .bar .logo svg{height:34px;width:auto;display:block}
+  
+  .bar .tag{font-size:12px;letter-spacing:.02em;color:var(--ink-soft);border:1px solid var(--line);padding:5px 9px;white-space:nowrap}
+
+  /* hero */
+  .hero{position:relative;background:var(--paper);border-bottom:1px solid var(--line);overflow:hidden}
+  .hero:before{content:"";position:absolute;inset-inline-start:-40px;top:-60px;width:220px;height:2px;background:var(--teal);transform:rotate(-35deg);transform-origin:left center;opacity:.9}
+  .hero:after{content:"";position:absolute;inset-inline-start:40px;top:-20px;width:150px;height:2px;background:var(--teal);transform:rotate(-35deg);transform-origin:left center;opacity:.45}
+  .hero .wrap{padding-top:34px}
+  .eyebrow{display:inline-block;font-size:12.5px;font-weight:600;color:var(--teal);letter-spacing:.06em;margin:0 0 12px}
+  h1{font-size:34px;line-height:1.25;font-weight:700;margin:0 0 14px;letter-spacing:-.01em}
+  .lead{font-size:17px;color:var(--ink-soft);margin:0 0 22px;max-width:34ch}
+  .cta{display:inline-flex;align-items:center;justify-content:center;width:100%;background:var(--teal);color:#fff;font-family:inherit;font-size:16.5px;font-weight:600;border:0;padding:15px 22px;cursor:pointer;border-radius:0}
+  .cta:hover{background:#0C7E75}
+  .meta{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+  .meta li{background:var(--paper);padding:12px 13px}
+  .meta .k{display:block;font-size:11.5px;color:var(--ink-soft);letter-spacing:.04em;margin-bottom:2px}
+  .meta .v{font-size:14.5px;font-weight:600}
+
+  /* sections */
+  section{padding-top:38px}
+  h2{font-size:22px;font-weight:700;margin:0 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--ink-soft);font-size:14.5px;margin:0 0 18px}
+  .card{background:var(--paper);border:1px solid var(--line);padding:18px}
+
+  ul.plain{list-style:none;margin:0;padding:0}
+  ul.plain li{position:relative;padding-inline-start:20px;margin-bottom:10px;font-size:15.5px}
+  ul.plain li:before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:9px;height:2px;background:var(--teal)}
+
+  /* agenda */
+  .agenda{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .agenda li{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .agenda .t{font-family:"Schibsted Grotesk",sans-serif;font-weight:600;font-size:13.5px;color:var(--teal);padding-top:2px;direction:ltr;text-align:end}
+  .agenda .h{font-weight:600;font-size:15.5px;display:block}
+  .agenda .d{font-size:13.5px;color:var(--ink-soft);display:block;margin-top:2px}
+  .agenda li.brk .h{font-weight:500;color:var(--ink-soft)}
+
+  /* price */
+  .prices{display:grid;gap:12px}
+  .price{background:var(--paper);border:1px solid var(--line);padding:16px}
+  .price.hot{border-color:var(--teal);border-width:2px}
+  .price .name{font-size:14px;color:var(--ink-soft);display:block}
+  .price .amt{font-size:28px;font-weight:700;line-height:1.2;margin:4px 0 2px}
+  .price .amt span{font-size:15px;font-weight:500;color:var(--ink-soft)}
+  .price .when{font-size:13px;color:var(--teal);font-weight:600}
+  .price .inc{font-size:13.5px;color:var(--ink-soft);margin-top:8px;border-top:1px solid var(--line);padding-top:8px}
+  .fine{font-size:13.5px;color:var(--ink-soft);margin:12px 0 0}
+
+  /* form */
+  form{display:grid;gap:14px}
+  .fld{display:grid;gap:6px}
+  label{font-size:14px;font-weight:600}
+  .hint{font-size:12.5px;color:var(--ink-soft);font-weight:400}
+  input[type=text],input[type=tel],input[type=email],select,textarea{
+    font-family:inherit;font-size:16px;color:var(--navy);background:#fff;
+    border:1px solid #C9C0B0;padding:12px;border-radius:0;width:100%
+  }
+  input[dir=ltr]{text-align:left}
+  textarea{min-height:76px;resize:vertical}
+  .two{display:grid;gap:14px}
+  .note{font-size:12.5px;color:var(--ink-soft);line-height:1.65}
+  .btn-submit{background:var(--navy);color:#fff;border:0;font-family:inherit;font-size:16.5px;font-weight:600;padding:15px;cursor:pointer;border-radius:0}
+  .btn-submit:hover{background:#123A63}
+  .btn-submit[disabled]{opacity:.6;cursor:progress}
+  .form-msg{display:none;padding:14px;font-size:14.5px;border:1px solid}
+  .form-msg.ok{display:block;background:#E7F3F1;border-color:var(--teal);color:#0A5F58}
+  .form-msg.err{display:block;background:#FBEDEA;border-color:var(--danger);color:var(--danger)}
+  .hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+
+  /* payment */
+  .pay-num{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--navy);color:#fff;padding:14px 16px;flex-wrap:wrap}
+  .pay-num .lbl{font-size:12px;color:#BFD4D0;display:block}
+  .pay-num .num{font-family:"Schibsted Grotesk",sans-serif;font-size:22px;font-weight:600;direction:ltr;letter-spacing:.02em}
+  .copy{background:transparent;border:1px solid rgba(255,255,255,.45);color:#fff;font-family:inherit;font-size:13px;padding:8px 14px;cursor:pointer}
+  .copy:hover{background:rgba(255,255,255,.12)}
+  .steps{list-style:none;counter-reset:s;margin:16px 0 0;padding:0}
+  .steps li{counter-increment:s;position:relative;padding-inline-start:38px;margin-bottom:12px;font-size:15px}
+  .steps li:before{content:counter(s);position:absolute;inset-inline-start:0;top:1px;width:26px;height:26px;background:var(--teal);color:#fff;font-family:"Schibsted Grotesk",sans-serif;font-weight:600;font-size:14px;display:flex;align-items:center;justify-content:center}
+  .callout{border-inline-start:4px solid var(--danger);background:#FBEDEA;padding:13px 15px;font-size:14px;color:#7A2417;margin-top:16px}
+  .callout strong{color:var(--danger)}
+  .paylink{display:none;margin-top:16px}
+  .paylink.on{display:block}
+  .paylink a.wa{background:var(--navy)}
+  .paylink a{display:block;text-align:center;background:var(--teal);color:#fff;font-weight:600;padding:15px;font-size:16px}
+  .warnline{border-inline-start:4px solid var(--navy);background:#fff;padding:13px 15px;font-size:14px;margin-top:16px}
+
+  .draftbar{background:#FFF4D6;border-bottom:1px solid #E3C56B;color:#6B4E00;font-size:13px;padding:9px 0;text-align:center}
+  .draftbar b{color:#6B4E00}
+  .draftnote{font-size:13px;color:#6B4E00;background:#FFF4D6;border:1px solid #E3C56B;padding:9px 12px;margin:0 0 14px}
+  footer{margin-top:44px;border-top:1px solid var(--line);padding-top:20px;font-size:13px;color:var(--ink-soft)}
+  footer .row{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:10px}
+  footer b{color:var(--navy)}
+  footer .lat{font-family:"Schibsted Grotesk",sans-serif;direction:ltr}
+
+  @media (min-width:640px){
+    h1{font-size:44px}
+    .lead{font-size:18px}
+    .cta{width:auto;min-width:260px}
+    .meta{grid-template-columns:repeat(4,1fr)}
+    .two{grid-template-columns:1fr 1fr}
+    .prices{grid-template-columns:repeat(3,1fr)}
+    .wrap{padding:0 26px 72px}
+    .hero .wrap{padding-top:52px}
+    h2{font-size:26px}
+  }
+</style>
+</head>
+<body>
+
+
+<div class="bar">
+  <div class="wrap">
+    <div class="logo"><svg xmlns="http://www.w3.org/2000/svg" width="642" height="222" viewBox="0 0 642 222"><rect x="71.60" y="147.28" width="36.12" height="49.88" rx="2.58" fill="#0B2A4A"/><rect x="118.04" y="114.60" width="36.12" height="82.56" rx="2.58" fill="#0B2A4A"/><rect x="164.48" y="85.36" width="36.12" height="111.80" rx="2.58" fill="#0B2A4A"/><path d="M25.16,130.08 L85.36,93.96 L126.64,109.44 L220.08,43.09" fill="none" stroke="#0E9187" stroke-width="11.18" stroke-linecap="round" stroke-linejoin="round"/><path d="M245.32,25.16 L227.73,59.80 L206.82,30.35Z" fill="#0E9187"/><rect x="290" y="30" width="5" height="172" fill="#0B2A4A"/><path d="M361.392 143.568Q351.76 143.568 342.856 141.16000000000003Q333.952 138.752 328.352 134.944L335.632 118.592Q340.896 121.952 347.784 124.136Q354.672 126.32 361.504 126.32Q366.096 126.32 368.896 125.47999999999999Q371.696 124.64 372.98400000000004 123.24000000000001Q374.272 121.84 374.272 119.936Q374.272 117.248 371.808 115.68Q369.344 114.112 365.424 113.104Q361.504 112.096 356.744 111.088Q351.984 110.08 347.224 108.512Q342.464 106.944 338.544 104.424Q334.624 101.904 332.16 97.816Q329.696 93.72800000000001 329.696 87.45599999999999Q329.696 80.4 333.56 74.688Q337.424 68.976 345.152 65.50399999999999Q352.88 62.032 364.416 62.032Q372.144 62.032 379.592 63.768Q387.04 65.504 392.86400000000003 68.864L386.032 85.328Q380.432 82.304 374.944 80.792Q369.456 79.28 364.304 79.28Q359.712 79.28 356.91200000000003 80.232Q354.112 81.184 352.88 82.752Q351.648 84.32 351.648 86.336Q351.648 88.912 354.05600000000004 90.424Q356.464 91.936 360.44 92.888Q364.416 93.84 369.176 94.848Q373.936 95.856 378.696 97.368Q383.456 98.88 387.376 101.4Q391.296 103.92 393.70399999999995 108.00800000000001Q396.11199999999997 112.096 396.11199999999997 118.256Q396.11199999999997 125.088 392.248 130.856Q388.384 136.624 380.712 140.096Q373.04 143.568 361.392 143.568ZM406.304 142.0V63.599999999999994H446.4Q461.856 63.599999999999994 469.472 69.256Q477.08799999999997 74.91199999999999 477.08799999999997 84.096Q477.08799999999997 90.144 473.89599999999996 94.68Q470.704 99.21600000000001 464.93600000000004 101.848Q459.168 104.47999999999999 451.216 104.47999999999999L453.456 99.104Q461.744 99.104 467.904 101.624Q474.064 104.144 477.48 108.904Q480.896 113.664 480.896 120.496Q480.896 130.688 472.664 136.344Q464.432 142.0 448.64 142.0ZM428.256 125.984H446.848Q452.56 125.984 455.528 124.024Q458.496 122.064 458.496 118.032Q458.496 114.0 455.528 112.03999999999999Q452.56 110.08 446.848 110.08H426.688V94.73599999999999H443.488Q449.088 94.73599999999999 451.88800000000003 92.832Q454.688 90.928 454.688 87.12Q454.688 83.312 451.88800000000003 81.464Q449.088 79.616 443.488 79.616H428.256ZM492.43199999999996 142.0V63.599999999999994H529.504Q542.496 63.599999999999994 552.352 68.416Q562.208 73.232 567.752 81.968Q573.296 90.70400000000001 573.296 102.8Q573.296 114.78399999999999 567.752 123.576Q562.208 132.368 552.352 137.184Q542.496 142.0 529.504 142.0ZM514.608 124.304H528.608Q535.328 124.304 540.3119999999999 121.78399999999999Q545.2959999999999 119.264 548.096 114.392Q550.896 109.52 550.896 102.8Q550.896 95.96799999999999 548.096 91.15199999999999Q545.2959999999999 86.336 540.3119999999999 83.816Q535.328 81.29599999999999 528.608 81.29599999999999H514.608Z" fill="#0B2A4A"/><path d="M341.1188 192.3192Q338.9642 192.3192 337.1155 191.61430000000001Q335.2668 190.9094 333.91020000000003 189.606Q332.5536 188.3026 331.7955 186.54700000000003Q331.0374 184.7914 331.0374 182.69Q331.0374 180.58859999999999 331.7955 178.833Q332.5536 177.0774 333.9235 175.774Q335.2934 174.4706 337.1288 173.76569999999998Q338.9642 173.0608 341.1454 173.0608Q343.566 173.0608 345.5211 173.89870000000002Q347.4762 174.7366 348.8062 176.3592L346.0398 178.9128Q345.0822 177.8222 343.91179999999997 177.2769Q342.7414 176.7316 341.3582 176.7316Q340.0548 176.7316 338.9642 177.1572Q337.8736 177.5828 337.0756 178.3808Q336.2776 179.1788 335.8387 180.26940000000002Q335.3998 181.36 335.3998 182.69Q335.3998 184.02 335.8387 185.1106Q336.2776 186.2012 337.0756 186.9992Q337.8736 187.7972 338.9642 188.2228Q340.0548 188.6484 341.3582 188.6484Q342.7414 188.6484 343.91179999999997 188.10309999999998Q345.0822 187.5578 346.0398 186.4406L348.8062 188.9942Q347.4762 190.6168 345.5211 191.46800000000002Q343.566 192.3192 341.1188 192.3192ZM370.8576 192.3192Q368.64979999999997 192.3192 366.7745 191.601Q364.8992 190.8828 363.52930000000003 189.57940000000002Q362.1594 188.276 361.4013 186.5204Q360.6432 184.7648 360.6432 182.69Q360.6432 180.6152 361.4013 178.8596Q362.1594 177.10399999999998 363.5426 175.80059999999997Q364.9258 174.4972 366.78779999999995 173.779Q368.64979999999997 173.0608 370.831 173.0608Q373.0388 173.0608 374.8875 173.779Q376.7362 174.4972 378.10609999999997 175.80059999999997Q379.476 177.10399999999998 380.24739999999997 178.84629999999999Q381.0188 180.58859999999999 381.0188 182.69Q381.0188 184.7648 380.24739999999997 186.5337Q379.476 188.3026 378.10609999999997 189.5927Q376.7362 190.8828 374.8875 191.601Q373.0388 192.3192 370.8576 192.3192ZM370.831 188.6484Q372.08119999999997 188.6484 373.1319 188.2228Q374.1826 187.7972 374.9806 186.9992Q375.7786 186.2012 376.2175 185.1106Q376.65639999999996 184.02 376.65639999999996 182.69Q376.65639999999996 181.36 376.2175 180.26940000000002Q375.7786 179.1788 374.9939 178.3808Q374.2092 177.5828 373.1452 177.1572Q372.08119999999997 176.7316 370.831 176.7316Q369.5808 176.7316 368.5301 177.1572Q367.4794 177.5828 366.6814 178.3808Q365.8834 179.1788 365.4445 180.26940000000002Q365.0056 181.36 365.0056 182.69Q365.0056 183.9934 365.4445 185.09730000000002Q365.8834 186.2012 366.6681 186.9992Q367.45279999999997 187.7972 368.5168 188.2228Q369.5808 188.6484 370.831 188.6484ZM395.43600000000004 192.0V173.38H399.0004L409.9862 186.7864H408.2572V173.38H412.51320000000004V192.0H408.97540000000004L397.963 178.5936H399.692V192.0ZM434.21880000000004 192.3192Q431.98440000000005 192.3192 429.93620000000004 191.7207Q427.88800000000003 191.1222 426.6378 190.1646L428.10080000000005 186.9194Q429.29780000000005 187.7706 430.93370000000004 188.3159Q432.56960000000004 188.8612 434.2454 188.8612Q435.52220000000005 188.8612 436.30690000000004 188.6085Q437.0916 188.3558 437.46400000000006 187.90359999999998Q437.8364 187.4514 437.8364 186.8662Q437.8364 186.1214 437.25120000000004 185.6825Q436.66600000000005 185.2436 435.70840000000004 184.96429999999998Q434.7508 184.685 433.5937 184.4323Q432.43660000000006 184.1796 431.27950000000004 183.8072Q430.1224 183.4348 429.1648 182.8496Q428.20720000000006 182.2644 427.60870000000006 181.3068Q427.01020000000005 180.3492 427.01020000000005 178.8596Q427.01020000000005 177.2636 427.8747000000001 175.9469Q428.73920000000004 174.6302 430.48150000000004 173.84550000000002Q432.22380000000004 173.0608 434.85720000000003 173.0608Q436.61280000000005 173.0608 438.3152 173.4731Q440.0176 173.8854 441.321 174.71L439.99100000000004 177.9818Q438.68760000000003 177.237 437.3842 176.8779Q436.0808 176.5188 434.8306 176.5188Q433.58040000000005 176.5188 432.78240000000005 176.8114Q431.98440000000005 177.10399999999998 431.63860000000005 177.5695Q431.29280000000006 178.035 431.29280000000006 178.64679999999998Q431.29280000000006 179.365 431.87800000000004 179.8039Q432.46320000000003 180.2428 433.42080000000004 180.5088Q434.37840000000006 180.7748 435.53550000000007 181.0408Q436.6926 181.3068 437.84970000000004 181.6526Q439.00680000000006 181.9984 439.96440000000007 182.5836Q440.922 183.1688 441.5205 184.1264Q442.119 185.084 442.119 186.547Q442.119 188.1164 441.24120000000005 189.4198Q440.3634 190.7232 438.6211 191.5212Q436.8788 192.3192 434.21880000000004 192.3192ZM464.51619999999997 192.3192Q460.5528 192.3192 458.3184 190.1114Q456.084 187.9036 456.084 183.8072V173.38H460.3932V183.6476Q460.3932 186.3076 461.4838 187.478Q462.57439999999997 188.6484 464.5428 188.6484Q466.5112 188.6484 467.6018 187.478Q468.6924 186.3076 468.6924 183.6476V173.38H472.9484V183.8072Q472.9484 187.9036 470.714 190.1114Q468.4796 192.3192 464.51619999999997 192.3192ZM488.37640000000005 192.0V173.38H492.6856V188.4888H502.02220000000005V192.0ZM517.4768 192.0V176.8912H511.51840000000004V173.38H527.7444V176.8912H521.7860000000001V192.0ZM541.2306 192.0V173.38H545.5398V192.0ZM561.1274000000001 192.0V173.38H564.6918000000001L575.6776000000001 186.7864H573.9486V173.38H578.2046V192.0H574.6668000000001L563.6544 178.5936H565.3834V192.0ZM602.783 192.3192Q600.5752 192.3192 598.7265 191.61430000000001Q596.8778 190.9094 595.5079 189.606Q594.1379999999999 188.3026 593.3798999999999 186.54700000000003Q592.6218 184.7914 592.6218 182.69Q592.6218 180.58859999999999 593.3798999999999 178.833Q594.1379999999999 177.0774 595.5211999999999 175.774Q596.9044 174.4706 598.7664 173.76569999999998Q600.6283999999999 173.0608 602.8628 173.0608Q605.3366 173.0608 607.3182999999999 173.8854Q609.3 174.71 610.6565999999999 176.2794L607.8901999999999 178.833Q606.8793999999999 177.769 605.6823999999999 177.25029999999998Q604.4853999999999 176.7316 603.0756 176.7316Q601.7189999999999 176.7316 600.6017999999999 177.1572Q599.4846 177.5828 598.6732999999999 178.3808Q597.862 179.1788 597.4231 180.26940000000002Q596.9842 181.36 596.9842 182.69Q596.9842 183.9934 597.4231 185.084Q597.862 186.1746 598.6732999999999 186.98590000000002Q599.4846 187.7972 600.5885 188.2228Q601.6923999999999 188.6484 603.0224 188.6484Q604.2991999999999 188.6484 605.5094999999999 188.23610000000002Q606.7198 187.8238 607.8635999999999 186.8396L610.3108 189.9518Q608.7946 191.0956 606.7863 191.7074Q604.7779999999999 192.3192 602.783 192.3192ZM610.3108 189.9518 606.3739999999999 189.3932V182.3974H610.3108Z" fill="#0B2A4A"/></svg></div>
+    <div class="tag">تريننج من SBD Consulting</div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">أونلاين · الأربع 30 ديسمبر 2026</p>
+    <h1>أصول السيلز<br />من الصفر</h1>
+    <p class="lead">في يوم واحد هتفهم البيع بيمشي إزاي، وتطلع بخطوات تقدر تطبقها في أول مقابلة أو أول عميل.</p>
+    <button class="cta" type="button" data-scroll="register">احجز مكانك</button>
+    <ul class="meta">
+      <li><span class="k">اليوم</span><span class="v">الأربع 30 ديسمبر</span></li>
+      <li><span class="k">الوقت</span><span class="v">4 لـ 9 بالليل</span></li>
+      <li><span class="k">المدة</span><span class="v">5 ساعات تدريبية</span></li>
+      <li><span class="k">الشهادة</span><span class="v">عربي وإنجليزي</span></li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>التريننج ده لمين؟</h2>
+    <p class="sub">لكل واحد لسه في أول الطريق، ومش عايز يبدأ بالتجربة والغلط.</p>
+    <div class="card">
+      <ul class="plain">
+        <li>خريجين جداد بيدوروا على أول شغل في السيلز.</li>
+        <li>ناس عايزة تغيّر مجالها للسيلز.</li>
+        <li>سيلز مبتدئين في أول سنة، عايزين يظبطوا أساسهم.</li>
+        <li>أصحاب مشاريع صغيرة بيبيعوا بنفسهم.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>يومك هيبقى إزاي</h2>
+    <p class="sub">الأجندة بالساعة، من 4 العصر لـ 9 بالليل بتوقيت القاهرة.</p>
+    <ul class="agenda">
+      <li><span class="t">4:00</span><span><span class="h">عقلية البائع ودورة البيع كاملة</span><span class="d">تفهم مراحل البيع من أول عميل محتمل لحد الإغلاق.</span></span></li>
+      <li><span class="t">4:45</span><span><span class="h">فهم العميل وأسئلة الاكتشاف</span><span class="d">تطلع بقائمة أسئلة جاهزة تستخدمها في أي مكالمة.</span></span></li>
+      <li class="brk"><span class="t">5:30</span><span><span class="h">استراحة 15 دقيقة</span></span></li>
+      <li><span class="t">5:45</span><span><span class="h">عرض القيمة والتقديم</span><span class="d">تكتب عرض قيمة لمنتج في 3 سطور.</span></span></li>
+      <li><span class="t">6:30</span><span><span class="h">التعامل مع الاعتراضات</span><span class="d">السعر، والوقت، والثقة، والمنافس: ردود عملية على أشهر 4 اعتراضات.</span></span></li>
+      <li class="brk"><span class="t">7:15</span><span><span class="h">استراحة 15 دقيقة</span></span></li>
+      <li><span class="t">7:30</span><span><span class="h">الإغلاق والمتابعة وتنظيم العملاء</span><span class="d">خطة متابعة بسيطة وشيت عملاء.</span></span></li>
+      <li><span class="t">8:15</span><span><span class="h">Role Play حي وأسئلة</span><span class="d">تجربة بيع قدام المدرب وتعليق مباشر.</span></span></li>
+      <li><span class="t">8:45</span><span><span class="h">اختبار قصير وتسليم الشهادات</span><span class="d">شهادة إلكترونية عربي وإنجليزي.</span></span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>هتطلع بإيه في إيدك</h2>
+    <div class="card">
+      <ul class="plain">
+        <li>شيت متابعة عملاء جاهز، وقائمة أسئلة الاكتشاف، وسكريبت أول مكالمة، كلها ملفات PDF.</li>
+        <li>شهادة إلكترونية عربي وإنجليزي بكود تحقق، بتصميم SBD وإمضاء المدرب.</li>
+        <li>الشهادة بتستحقها لو حضرت 80% من الوقت على الأقل وعدّيت الاختبار القصير آخر اليوم.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>مين هيدرّب</h2>
+    <div class="card">
+      <p style="margin:0"><b>د. علي عبد الصبور</b>، مؤسس SBD Consulting، وأكتر من 20 سنة في البيع والإدارة. المحتوى مبني على منهج MAPS اللي SBD بتشتغل بيه مع شركاتها.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>السعر</h2>
+    <p class="sub">الأسعار بالجنيه المصري، وبتشمل الحضور والشهادة الإلكترونية والملفات.</p>
+    <div class="prices">
+      <div class="price hot" id="pEarly">
+        <span class="name">حجز مبكر</span>
+        <div class="amt">699 <span>جنيه</span></div>
+        <span class="when" id="pEarlyWhen">لحد آخر يوم 23 ديسمبر</span>
+        <p class="inc">الحضور + الشهادة الإلكترونية عربي وإنجليزي + ملفات PDF.</p>
+      </div>
+      <div class="price" id="pRegular">
+        <span class="name">السعر العادي</span>
+        <div class="amt">999 <span>جنيه</span></div>
+        <span class="when">من 24 لـ 29 ديسمبر</span>
+        <p class="inc">نفس المحتوى بالكامل.</p>
+      </div>
+      <div class="price" id="pDuo">
+        <span class="name">باقة اتنين أصحاب</span>
+        <div class="amt">1,600 <span>جنيه للاتنين</span></div>
+        <span class="when">من 24 ديسمبر، يعني 800 للفرد</span>
+        <p class="inc">نفس المحتوى للاتنين، بدل 1,998 جنيه.</p>
+      </div>
+    </div>
+    <p class="fine">قبل 24 ديسمبر، لو هتحجز إنت وصاحبك، كل واحد يحجز بسعر الحجز المبكر 699. نسخة الشهادة مطبوعة على ورق فاخر في فولدر: زيادة 300 جنيه + الشحن، وبنأكد معاك تكلفة الشحن على واتساب.</p>
+  </section>
+
+  <section id="register">
+    <h2>سجّل مكانك</h2>
+    <p class="sub">خطوتين: سجّل بياناتك هنا، وبعدها ادفع على إنستاباي وابعت صورة التحويل على واتساب.</p>
+    <form id="reg" novalidate>
+      <div class="two">
+        <div class="fld">
+          <label for="name_ar">الاسم بالعربي</label>
+          <input id="name_ar" name="name_ar" type="text" required autocomplete="name" />
+        </div>
+        <div class="fld">
+          <label for="name_en">الاسم بالإنجليزي <span class="hint">زي ما هيتكتب في الشهادة</span></label>
+          <input id="name_en" name="name_en" type="text" dir="ltr" required autocomplete="off" />
+        </div>
+      </div>
+      <div class="two">
+        <div class="fld">
+          <label for="phone">الموبايل / واتساب</label>
+          <input id="phone" name="phone" type="tel" dir="ltr" inputmode="tel" placeholder="01xxxxxxxxx" required autocomplete="tel" />
+        </div>
+        <div class="fld">
+          <label for="email">الإيميل</label>
+          <input id="email" name="email" type="email" dir="ltr" required autocomplete="email" />
+        </div>
+      </div>
+      <div class="two">
+        <div class="fld">
+          <label for="job">الوظيفة الحالية</label>
+          <input id="job" name="job" type="text" placeholder="مثال: طالب، محاسب، سيلز مبتدئ" />
+        </div>
+        <div class="fld">
+          <label for="package">الباقة</label>
+          <select id="package" name="package" required>
+            <option value="early" data-amt="699">حجز مبكر، 699 جنيه</option>
+            <option value="regular" data-amt="999">السعر العادي، 999 جنيه</option>
+            <option value="duo" data-amt="1600">باقة اتنين أصحاب، 1,600 جنيه</option>
+          </select>
+        </div>
+      </div>
+      <div id="friendBox" hidden>
+        <p class="sub" style="margin:4px 0 10px">بيانات صاحبك</p>
+        <div class="two">
+          <div class="fld">
+            <label for="f_name_ar">اسم صاحبك بالعربي</label>
+            <input id="f_name_ar" name="f_name_ar" type="text" autocomplete="off" />
+          </div>
+          <div class="fld">
+            <label for="f_name_en">اسمه بالإنجليزي <span class="hint">زي ما هيتكتب في الشهادة</span></label>
+            <input id="f_name_en" name="f_name_en" type="text" dir="ltr" autocomplete="off" />
+          </div>
+        </div>
+        <div class="fld">
+          <label for="f_phone">موبايل صاحبك / واتساب</label>
+          <input id="f_phone" name="f_phone" type="tel" dir="ltr" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="off" />
+        </div>
+      </div>
+      <div class="fld">
+        <label for="printed">عايز نسخة مطبوعة من الشهادة؟</label>
+        <select id="printed" name="printed">
+          <option value="no">لا، الشهادة الإلكترونية تكفيني</option>
+          <option value="yes">أيوه، زيادة 300 جنيه + الشحن</option>
+        </select>
+      </div>
+      <div class="fld">
+        <label for="notes">أي حاجة تحب تقولها؟ <span class="hint">اختياري</span></label>
+        <textarea id="notes" name="notes"></textarea>
+      </div>
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <button class="btn-submit" type="submit" id="submitBtn">أكّد التسجيل</button>
+      <div class="form-msg" id="msg" role="status" aria-live="polite"></div>
+      <p class="note">بياناتك بتوصل لـ SBD Consulting عن طريق Web3Forms، وسياسة الخصوصية بتاعتهم على <a href="https://web3forms.com/privacy" target="_blank" rel="noopener noreferrer">web3forms.com/privacy</a>. البيانات بتستخدم للتسجيل والتواصل بس، والصفحة مش بتاخد أي بيانات كارت.</p>
+    </form>
+  </section>
+
+  <section id="pay">
+    <h2>الدفع على إنستاباي</h2>
+    <p class="sub">الدفع بيتم من تطبيق إنستاباي من خلال لينك الدفع الرسمي بتاع د. علي عبد الصبور.</p>
+
+    <div class="pay-num" id="amountBox">
+      <div>
+        <span class="lbl">المبلغ المطلوب</span>
+        <span class="num" id="payAmount">699 جنيه</span>
+        <span class="lbl" id="payAmountNote">حجز مبكر</span>
+      </div>
+    </div>
+
+    <ol class="steps">
+      <li>سجّل بياناتك في الفورم اللي فوق الأول.</li>
+      <li>اضغط على زر <b>ادفع على إنستاباي</b> تحت، هيفتحلك صفحة الدفع أو تطبيق إنستاباي.</li>
+      <li>اتأكد إن اسم المستلم اللي ظاهر هو <b>علي عبد الصبور</b>.</li>
+      <li>اكتب المبلغ المطلوب اللي فوق بالظبط، وأكّد التحويل بالـ IPN PIN بتاعك.</li>
+      <li>خد سكرين شوت من التحويل، وابعتها على واتساب مع اسمك. الزر التاني تحت بيفتحلك الرسالة جاهزة.</li>
+      <li>بنأكد حجزك على واتساب، وقبل التريننج بساعة بيوصلك لينك الزووم.</li>
+    </ol>
+
+    <div class="paylink on">
+      <a id="payLink" href="https://ipn.eg/S/aliabdelsabourhussein/instapay/5XWWgC" target="_blank" rel="noopener noreferrer">ادفع على إنستاباي</a>
+    </div>
+    <div class="paylink on" style="margin-top:10px">
+      <a id="waLink" class="wa" href="https://wa.me/201122403998" target="_blank" rel="noopener noreferrer">ابعت صورة التحويل على واتساب</a>
+    </div>
+
+    <div class="callout">
+      <strong>قبل ما تأكد التحويل:</strong> بص على اسم المستلم في التطبيق. لازم يكون «علي عبد الصبور». لو الاسم مختلف، وقف وما تحوّلش، وكلّمنا على واتساب <span class="latin">01122403998</span>.
+    </div>
+
+    <div class="warnline">
+      الدفع محتاج حساب بنكي مصري أو محفظة مربوطة بتطبيق إنستاباي. الحجز بيتأكد بعد ما نستلم صورة التحويل.
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap" style="padding-bottom:0">
+    <div class="row">
+      <span><b>SBD Consulting</b></span>
+      <span>واتساب: <span class="lat">01122403998</span></span>
+      <span class="lat">sbdconsultingco@gmail.com</span>
+    </div>
+    <p style="margin:0">التريننج أونلاين مباشر. المواعيد بتوقيت القاهرة. لو حصل تغيير في الموعد بنبلّغ كل المسجلين على واتساب.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  // ==== الإعدادات: أي تعديل هنا بيغيّر الصفحة كلها ====
+  var CONFIG = {
+    draft: false,
+    earlyEnds: "2026-12-24T00:00:00+02:00",  // آخر الحجز المبكر = نهاية يوم 23 ديسمبر بتوقيت القاهرة
+    instapayLink: "https://ipn.eg/S/aliabdelsabourhussein/instapay/5XWWgC",
+    whatsapp: "01122403998",
+    whatsappIntl: "201122403998",
+    web3formsKey: "fff78a6a-141f-4f44-a351-94c1178c0715"
+  };
+
+  var $ = function(id){ return document.getElementById(id); };
+
+  var isEarly = Date.now() < new Date(CONFIG.earlyEnds).getTime();
+  var pkg = $("package");
+  var opt = function(v){ return pkg.querySelector('option[value="'+v+'"]'); };
+  if (isEarly) {
+    opt("regular").disabled = true; opt("regular").textContent = "السعر العادي، 999 جنيه (من 24 ديسمبر)";
+    opt("duo").disabled = true; opt("duo").textContent = "باقة اتنين أصحاب، 1,600 جنيه (من 24 ديسمبر)";
+    pkg.value = "early";
+  } else {
+    opt("early").disabled = true; opt("early").textContent = "حجز مبكر، 699 جنيه (انتهى 23 ديسمبر)";
+    pkg.value = "regular";
+    $("pEarly").className = "price"; $("pEarlyWhen").textContent = "انتهى يوم 23 ديسمبر";
+    $("pEarly").style.opacity = ".55";
+    $("pRegular").className = "price hot";
+  }
+  var LABEL = { early: "حجز مبكر", regular: "السعر العادي", duo: "باقة اتنين أصحاب" };
+  function amount(){
+    var o = pkg.options[pkg.selectedIndex];
+    return +o.getAttribute("data-amt");
+  }
+  function fmt(n){ return n.toLocaleString("en-US"); }
+  function refresh(){
+    var duo = pkg.value === "duo";
+    $("friendBox").hidden = !duo;
+    var printed = $("printed").value === "yes";
+    var copies = duo ? 2 : 1;
+    $("payAmount").textContent = fmt(amount()) + " جنيه";
+    $("payAmountNote").textContent = LABEL[pkg.value] + (printed ? "، والنسخة المطبوعة (" + fmt(300*copies) + " جنيه + الشحن) بنأكدها معاك على واتساب" : "");
+    var who = $("name_ar").value.trim() || "[اسمك]";
+    var text = "السلام عليكم، أنا " + who + "، سجلت في تريننج أصول السيلز من الصفر (" + LABEL[pkg.value] + ") ودفعت " + fmt(amount()) + " جنيه على إنستاباي. دي صورة التحويل.";
+    $("waLink").href = "https://wa.me/" + CONFIG.whatsappIntl + "?text=" + encodeURIComponent(text);
+  }
+  pkg.addEventListener("change", refresh);
+  $("printed").addEventListener("change", refresh);
+  $("name_ar").addEventListener("input", refresh);
+  refresh();
+
+  // scroll buttons
+  Array.prototype.forEach.call(document.querySelectorAll("[data-scroll]"), function(b){
+    b.addEventListener("click", function(){
+      var t = document.getElementById(b.getAttribute("data-scroll"));
+      if (t) t.scrollIntoView({behavior:"smooth", block:"start"});
+    });
+  });
+
+  // form
+  var form = $("reg"), msg = $("msg"), btn = $("submitBtn");
+
+  function show(kind, text){ msg.className = "form-msg " + kind; msg.textContent = text; }
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    msg.className = "form-msg";
+
+    var nameAr = $("name_ar").value.trim();
+    var nameEn = $("name_en").value.trim();
+    var phone  = $("phone").value.trim();
+    var email  = $("email").value.trim();
+
+    if (!nameAr) { show("err", "اكتب اسمك بالعربي."); $("name_ar").focus(); return; }
+    if (!nameEn) { show("err", "اكتب اسمك بالإنجليزي زي ما عايزه في الشهادة."); $("name_en").focus(); return; }
+    if (!/^[0-9+\s()-]{8,20}$/.test(phone)) { show("err", "رقم الموبايل مش مظبوط. اكتبه بالشكل ده: 01xxxxxxxxx"); $("phone").focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { show("err", "الإيميل مش مظبوط."); $("email").focus(); return; }
+    if (pkg.value === "duo" && (!$("f_name_ar").value.trim() || !$("f_name_en").value.trim() || !$("f_phone").value.trim())) { show("err", "اكتب اسم صاحبك بالعربي والإنجليزي ورقمه."); $("f_name_ar").focus(); return; }
+
+    var data = {
+      access_key: CONFIG.web3formsKey,
+      subject: "تسجيل تريننج أصول السيلز: " + nameAr,
+      from_name: "صفحة تريننج أصول السيلز",
+      replyto: email,
+      "الاسم بالعربي": nameAr,
+      "الاسم بالإنجليزي": nameEn,
+      "الموبايل": phone,
+      email: email,
+      "الوظيفة": $("job").value.trim() || "-",
+      "الباقة": LABEL[pkg.value] + " " + fmt(amount()) + " جنيه",
+      "صاحبه (باقة اتنين)": pkg.value === "duo" ? ($("f_name_ar").value.trim() + " / " + $("f_name_en").value.trim() + " / " + $("f_phone").value.trim()) : "-",
+      "نسخة مطبوعة": $("printed").value === "yes" ? "أيوه" : "لا",
+      "ملاحظات": $("notes").value.trim() || "-",
+      botcheck: ""
+    };
+
+    btn.disabled = true;
+    btn.textContent = "بنبعت…";
+
+    fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(data)
+    }).then(function(r){ return r.json(); }).then(function(res){
+      if (!res || res.success !== true) throw new Error("not ok");
+      show("ok", "وصلنا تسجيلك. فاضل خطوة الدفع: ادفع " + fmt(amount()) + " جنيه على إنستاباي من الزر تحت، وابعت صورة التحويل على واتساب.");
+      refresh();
+      $("pay").scrollIntoView({behavior:"smooth", block:"start"});
+      btn.textContent = "تم التسجيل";
+    }).catch(function(){
+      btn.disabled = false;
+      btn.textContent = "أكّد التسجيل";
+      show("err", "التسجيل مش راضي يتبعت من هنا. جرّب تاني، أو ابعت اسمك ورقمك على واتساب " + CONFIG.whatsapp + ".");
+    }).then(function(){
+      if (!btn.disabled) return;
+      btn.disabled = false;
+      setTimeout(function(){ if (btn.textContent === "بنبعت…") btn.textContent = "أكّد التسجيل"; }, 400);
+    });
+  });
+})();
+</script>
+</body>
+</html>
