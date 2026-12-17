@@ -86,6 +86,7 @@ footer{text-align:center;font-size:13px;color:var(--slate);padding:20px}
     <p class="eyebrow">اختبار ختام التدريب</p>
     <h1>اختبر نفسك في ١٠ أسئلة</h1>
     <p class="muted">الأسئلة عن اللي اتعلمناه في الأيام التلاتة. اختار إجابة واحدة لكل سؤال، ومفيش وقت محدد.</p>
+    <p class="muted">في الآخر هتبعت نتيجتك لعلي بالإيميل أو الواتساب بدوسة واحدة.</p>
     <p class="muted">النجاح من ٧٥٪ يعني ٨ إجابات صح من ١٠. لو ماوصلتش، هتشوف تراجع إيه وتعيد الاختبار لحد ما تعدّي.</p>
     <label for="name">اسمك بالكامل</label>
     <input type="text" id="name" autocomplete="name" placeholder="مثال: يوسف أحمد">
@@ -128,7 +129,7 @@ footer{text-align:center;font-size:13px;color:var(--slate);padding:20px}
 
 <script>
 (function(){
-  var EMAIL = "1e583e9659fa6c506f532d902386af7a";
+  var EMAIL = "aliabdelsabourali@gmail.com";
   var WA_NUMBER = "201122403998";
   var PASS = 8;
   var Q = [
@@ -230,39 +231,35 @@ footer{text-align:center;font-size:13px;color:var(--slate);padding:20px}
   }
 
   function send(score, secs, wrong, pass){
-    var detail = Q.map(function(q,i){ return ar(i+1) + "  " + q.t + "  " + (wrong.indexOf(i)<0 ? "صح" : "غلط") }).join("\n");
     var firstTry = history[0];
-    var data = {
-      "_subject": "نتيجة اختبار المبيعات  " + who.n + "  " + score + " من 10",
-      "_template": "table",
-      "_captcha": "false",
-      "الاسم": who.n,
-      "الواتساب": "+" + who.p,
-      "المحاولة": attempt,
-      "الدرجة": score + " من 10",
-      "النسبة": (score*10) + "%",
-      "النتيجة": pass ? "ناجح" : "لسه ماعداش",
-      "درجة أول محاولة": firstTry.s + " من 10",
-      "الوقت بالدقايق": (secs/60).toFixed(1),
-      "محتاج يراجع": wrong.length ? wrong.map(function(i){return Q[i].t}).join(" و ") : "ولا حاجة",
-      "تفاصيل الأسئلة": detail,
-      "التاريخ": new Date().toLocaleString("en-GB",{timeZone:"Africa/Cairo"}),
-      "كود المتابعة": "SBDQ|" + who.p + "|" + attempt + "|" + score + "|" + firstTry.s + "|" + secs + "|" + ans.join("")
-    };
-    var el = $("rSent"); el.textContent = "بنبعت نتيجتك لعلي عبد الصبور";
-    var ctl = window.AbortController ? new AbortController() : null;
-    if(ctl) setTimeout(function(){ctl.abort()}, 30000);
-    fetch("https://formsubmit.co/ajax/" + EMAIL, {method:"POST", signal: ctl ? ctl.signal : undefined, headers:{"Content-Type":"application/json","Accept":"application/json"}, body:JSON.stringify(data)})
-      .then(function(r){return r.json()})
-      .then(function(j){ if(j && String(j.success) === "true") el.textContent = "نتيجتك وصلت لعلي عبد الصبور"; else fallback(score) })
-      .catch(function(){ fallback(score) });
-  }
-  function fallback(score){
-    var text = "اختبار تدريب المبيعات\nالاسم " + who.n + "\nالمحاولة " + attempt + "\nالدرجة " + score + " من 10";
+    var subject = "نتيجة اختبار المبيعات  " + who.n + "  " + score + " من 10";
+    var lines = [
+      "الاسم " + who.n,
+      "الواتساب +" + who.p,
+      "عدد المحاولات " + attempt,
+      "الدرجة الحالية " + score + " من 10",
+      "النتيجة " + (pass ? "ناجح" : "لسه ماعداش"),
+      "درجة أول محاولة " + firstTry.s + " من 10",
+      "وقت أول محاولة بالدقايق " + (firstTry.sec/60).toFixed(1),
+      "كل المحاولات " + history.map(function(h){return h.s}).join(" ثم "),
+      "محتاج يراجع " + (wrong.length ? wrong.map(function(i){return Q[i].t}).join(" و ") : "ولا حاجة"),
+      "",
+      "SBDQ|" + who.p + "|" + attempt + "|" + score + "|" + firstTry.s + "|" + firstTry.sec + "|" + history.map(function(h){return h.s}).join(".")
+    ];
+    var body = lines.join("\n");
     var el = $("rSent"); el.innerHTML = "";
-    el.appendChild(document.createTextNode("النتيجة ماوصلتش أوتوماتيك. "));
-    var a = document.createElement("a"); a.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text); a.target = "_blank"; a.rel = "noopener"; a.textContent = "ابعتها لعلي على الواتساب";
-    el.appendChild(a);
+    var p1 = document.createElement("p"); p1.style.margin = "0 0 12px"; p1.style.color = "var(--navy)"; p1.style.fontWeight = "700";
+    p1.textContent = pass ? "آخر خطوة: ابعت نتيجتك لعلي عبد الصبور" : "ابعت نتيجة المحاولة دي لعلي، وبعدين راجع وأعد الاختبار";
+    el.appendChild(p1);
+    var row = document.createElement("div"); row.className = "row"; row.style.marginTop = "0";
+    var m = document.createElement("a"); m.className = "btn wa"; m.textContent = "ابعت بالإيميل";
+    m.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    var w = document.createElement("a"); w.className = "btn ghost"; w.textContent = "ابعت على الواتساب"; w.target = "_blank"; w.rel = "noopener";
+    w.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(subject + "\n" + body);
+    row.appendChild(m); row.appendChild(w); el.appendChild(row);
+    var p2 = document.createElement("p"); p2.className = "hint"; p2.style.marginTop = "10px";
+    p2.textContent = "الرسالة هتتفتح جاهزة، دوس إرسال بس";
+    el.appendChild(p2);
   }
 })();
 </script>
