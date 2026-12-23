@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-GlNlxxxP4br7qjpBpL8NGxwziIXZV3e04OVlO0LgVVA='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تشخيص نظام المبيعات</title>
+<meta name="description" content="اكتب أرقام شركتك واعرف الإيرادات الإضافية الممكنة من نفس عدد الـ Leads، وترتيب المشاكل، وخطة 30 يوم على منهجية MAPS.">
+<meta property="og:title" content="تشخيص نظام المبيعات | SBD Consulting">
+<meta property="og:description" content="شركتك بتخسر كام من الـ Leads اللي عندها أصلًا؟">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aliabdelsabourali.github.io/sales-diagnostic/">
+<meta property="og:image" content="https://aliabdelsabourali.github.io/assets/og.jpg">
+<link rel="icon" href="/assets/favicon.svg">
+<style>
+@font-face{font-family:Alexandria;font-weight:400;font-display:swap;src:url(fonts/alexandria-arabic-400-4HF7F2LT.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Alexandria;font-weight:700;font-display:swap;src:url(fonts/alexandria-arabic-700-K2Q2D2RF.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Alexandria;font-weight:400;font-display:swap;src:url(fonts/alexandria-latin-400-LAGZBPKL.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Alexandria;font-weight:700;font-display:swap;src:url(fonts/alexandria-latin-700-3C2FNEIP.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#071a2e);--ink:light-dark(#0b2238,#eaf4f6);--soft:light-dark(#4a5f72,#a9bfcc);--line:light-dark(#c9d5dc,#2b4a63);--panel:light-dark(#fff,#0e2a45);--tint:light-dark(#d9f3ee,#0c3b45);--navy:#0b2a4a;--teal:light-dark(#0b7f73,#4fd6c4);--hot:light-dark(#c93a24,#ff8d7a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Alexandria,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,Tahoma,sans-serif;line-height:1.3;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,46px)}h2{font-size:clamp(24px,3.4vw,34px)}h3{font-size:18px}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+input,select,button,textarea{font:inherit;color:inherit}
+button,.btn{min-height:44px;border-radius:8px;border:1px solid currentColor;background:none;padding:8px 18px;cursor:pointer;font-weight:500;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+a.btn{color:inherit}.main{background:var(--teal);color:light-dark(#fff,#06202e);border-color:transparent}
+:focus-visible{outline:3px solid #35bfae;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{background:var(--navy);color:#fff}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px;font-family:Alexandria,sans-serif}
+.brand b{font-size:18px}.brand button{font-family:Alexandria,sans-serif;font-size:14px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:end}
+.hero p{color:#c5d8e4;margin-top:12px}
+.big{font:700 clamp(38px,7vw,68px)/1.15 Alexandria,sans-serif;color:#5fe0cf;margin-top:22px;overflow-wrap:anywhere}
+.big small{font-size:.36em;color:#fff;font-weight:500}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px;height:clamp(230px,34vw,330px)}
+.col{display:flex;flex-direction:column;justify-content:flex-end;text-align:center}
+.col b{font:700 clamp(17px,2.4vw,24px) Alexandria,sans-serif}.col span{font-size:14px;color:#c5d8e4}
+.col i{display:block;background:#3d6385;border-radius:8px 8px 0 0;margin-top:8px;transition:height .35s;min-height:3px}
+.col:last-child i{background:#2bb8a6}
+@media(max-width:680px){.top{grid-template-columns:minmax(0,1fr)}.cols{height:210px}}
+</style>
+<header class="band hero"><div class="in">
+<div class="brand"><b dir="ltr">SBD Consulting</b><button id="reset" type="button">ابدأ من جديد</button></div>
+<div class="top"><div>
+<h1>شركتك بتخسر كام من الـ Leads اللي عندها أصلًا؟</h1>
+<p>اكتب أرقامك تحت، والنتيجة والخطة هيتغيروا قدامك فورًا.</p>
+<div class="big" id="extra" aria-live="polite"></div>
+<p id="extraNote"></p>
+</div>
+<div class="cols" aria-hidden="true"><div class="col"><b id="revA"></b><span>إيرادات الشهر دلوقتي</span><i id="barA"></i></div><div class="col"><b id="revB"></b><span>لو وصلت للهدف</span><i id="barB"></i></div></div>
+</div></div></header>
+
+<style>
+.nums{background:var(--tint)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;margin-top:24px}
+.grid label{font-weight:500;display:grid;gap:6px;align-content:start}
+.grid small{font-weight:400;color:var(--soft);font-size:14px}
+.grid input,.grid select{width:100%;min-height:48px;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:8px 12px}
+.bad{border-color:var(--hot)!important}
+.goal{margin-top:22px}.goal button[aria-pressed=true]{background:var(--teal);color:light-dark(#fff,#06202e);border-color:transparent}
+.sums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:22px;margin-top:30px;border-top:1px solid var(--line);padding-top:22px}
+.sums b{display:block;font:700 28px/1.35 Alexandria,sans-serif;overflow-wrap:anywhere}.sums span{color:var(--soft);font-size:15px}
+.neg{color:var(--hot)}#verdict{margin-top:20px;font-weight:500}
+</style>
+<section class="band nums"><div class="in">
+<h2>أرقام شركتك</h2><p id="sample">الأرقام الموجودة مثال للتوضيح. غيّرها بأرقامك.</p>
+<div class="grid" id="fields">
+<label>اسم الشركة <input id="name" autocomplete="organization" maxlength="60"><small>اختياري</small></label>
+<label>القطاع <select id="sector"></select></label>
+<label>العملة <select id="cur"><option>جنيه</option><option>ريال</option><option>درهم</option><option>دولار</option></select></label>
+<label>عدد الـ Leads شهريًا <input id="leads" inputmode="decimal"></label>
+<label>متوسط وقت أول رد <input id="resp" inputmode="decimal"><small>بالدقايق</small></label>
+<label>نسبة التحويل الحالية % <input id="conv" inputmode="decimal"><small>من كل 100 Lead، كام واحد بيشتري؟ لو البيع بياخد شهور، احسبها على Leads قديمة كفاية</small></label>
+<label>نسبة التحويل المستهدفة % <input id="target" inputmode="decimal"><small>هدف بتحدده إنت، مش توقع مضمون</small></label>
+<label>متوسط قيمة الصفقة <input id="deal" inputmode="decimal"><small>في العقارات: اكتب عمولتك، مش سعر الوحدة</small></label>
+<label>هامش الربح من الصفقة % <input id="margin" inputmode="decimal"><small>بعد تكلفة المنتج وعمولة البياع</small></label>
+<label>تكلفة السيستم شهريًا <input id="cost" inputmode="decimal"><small>اشتراكات وتشغيل وصيانة</small></label>
+</div>
+<div class="row goal" role="group" aria-label="هدف سريع"><span>هدف سريع:</span><button type="button" data-g="1.1">تحسن 10%</button><button type="button" data-g="1.25">تحسن 25%</button><button type="button" data-g="1.5">تحسن 50%</button></div>
+<div class="sums"><div><b id="oDeals"></b><span>صفقات إضافية في الشهر</span></div><div><b id="oProfit"></b><span>ربح إضافي قبل تكلفة السيستم</span></div><div><b id="oNet"></b><span>صافي الربح بعد تكلفة السيستم</span></div><div><b id="oBreak"></b><span>نسبة التحويل اللي تغطي التكلفة</span></div></div>
+<p id="verdict"></p>
+</div></section>
+
+<style>
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:28px 36px;margin-top:26px}
+fieldset{border:0;padding:0;margin:0}legend{font-weight:700;padding:0;margin-bottom:10px}
+.opt{display:flex;gap:10px;align-items:center;min-height:46px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;margin-top:8px;cursor:pointer}
+.opt:has(:checked){background:var(--tint);border-color:var(--teal);font-weight:500}.opt input{accent-color:var(--teal);width:20px;height:20px;flex:none;margin:0}
+</style>
+<section class="band"><div class="in"><h2>إزاي بتشتغلوا دلوقتي؟</h2><p>اختار اللي بيحصل فعلًا، مش اللي المفروض يحصل.</p><div class="qs" id="qs"></div></div></section>
+
+<style>
+.gaps{background:var(--navy);color:#fff}.gaps>div>p{color:#c5d8e4;margin-top:8px}
+.gap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:10px 32px;padding:22px 0;border-top:1px solid #34577a}
+#gaps{margin-top:26px}.tag{display:inline-block;margin-top:8px;padding:2px 12px;border-radius:6px;font-size:14px;font-weight:700;background:#5fe0cf;color:#06202e}
+.tag.w{background:#fff}.tag.a{background:#ff9d8c}
+.gap dl{margin:0;display:grid;gap:8px}.gap dt{color:#9fc0d4;font-size:14px}.gap dd{margin:0}
+.agent{background:#123d62;border-radius:10px;padding:20px;margin-top:12px}.agent p{margin-top:6px}
+@media(max-width:680px){.gap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band gaps"><div class="in"><h2>تبدأ بإيه الأول؟</h2><p>ترتيب استرشادي من إجاباتك، حسب حجم كل فجوة وتأثيرها على البيع.</p><div id="gaps"></div><div class="agent"><h3 id="agT"></h3><p id="agP"></p></div></div></section>
+
+<style>
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:28px;margin-top:28px}
+.plan h3 span{display:block;color:var(--teal);font-size:15px;font-weight:500}.plan section{border-top:4px solid var(--teal);padding-top:14px}
+.plan ul{margin:10px 0 0;padding-inline-start:20px}.plan li{margin-bottom:8px}
+</style>
+<section class="band"><div class="in"><h2>خطة 30 يوم على منهجية <bdi>MAPS</bdi></h2><div class="plan" id="plan"></div></div></section>
+
+<style>
+.out{background:var(--tint)}textarea{width:100%;height:340px;margin:18px 0 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:16px;line-height:1.75;resize:vertical}
+.end{background:var(--navy);color:#fff}.end p{color:#c5d8e4;margin:10px 0 20px}.end .main{background:#5fe0cf;color:#06202e}
+</style>
+<section class="band out"><div class="in"><h2>الـ Prompt الجاهز لأول نسخة</h2><p>مكتوب من إجاباتك. انسخه في Claude أو Lovable أو Base44، وجرّبه ببيانات وهمية قبل بيانات عملائك.</p>
+<textarea id="prompt" readonly aria-label="الـ Prompt"></textarea><div class="row"><button class="main" type="button" id="cp">انسخ الـ Prompt</button><span id="cpMsg" role="status"></span></div></div></section>
+
+<section class="band end"><div class="in"><h2>عايز حد يراجع النتيجة معاك؟</h2><p>انسخ التقرير وابعته لفريق SBD Consulting على واتساب: <bdi dir="ltr">01122403998</bdi>. أرقامك بتفضل على جهازك، ومش بتوصلنا إلا لو بعتها بنفسك.</p>
+<div class="row"><button class="main" type="button" id="cr">انسخ التقرير</button><a class="btn" href="https://wa.me/201122403998" target="_blank" rel="noopener noreferrer">افتح واتساب</a><span id="crMsg" role="status"></span></div></div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const SEC={
+ 'خدمات واستشارات':'نوع الخدمة المطلوبة، حجم المشكلة، الميزانية، صاحب القرار، موعد البدء',
+ 'عقارات':'الميزانية، المنطقة، نوع الوحدة، سكن أو استثمار، طريقة السداد، موعد الشراء',
+ 'SaaS وبرمجيات':'حجم الشركة، عدد المستخدمين، السيستم الحالي، صاحب القرار، موعد التشغيل',
+ 'تجارة وتجزئة':'المنتج المطلوب، الكمية، الميزانية، مكان التوصيل، موعد الشراء',
+ 'تدريب وتعليم':'البرنامج المطلوب، المستوى الحالي، الهدف، الميزانية، المواعيد المناسبة',
+ 'صناعة ومقاولات':'المواصفات، الكمية أو حجم المشروع، الميزانية، موعد التوريد، صاحب القرار'};
+const Q=[
+ ['record','الـ Leads بتتسجل فين؟',['كلها في CRM واحد','جزء على Excel وجزء على واتساب','في موبايلات البياعين أو دفاتر']],
+ ['follow','المتابعة بتحصل إزاي؟',['خطوات ومواعيد محددة لكل Lead','كل بياع حسب طريقته','مرة أو اتنين وبعدها بننسى']],
+ ['qualify','بتعرفوا العميل الجاد إزاي؟',['معايير مكتوبة وبتتطبق','بخبرة كل بياع','كله بيتعامل زي بعضه']],
+ ['assign','الـ Lead بيروح لمين؟',['قاعدة واضحة حسب التخصص','المدير بيوزع يدوي','اللي يلحق ياخده']],
+ ['loss','بتسجلوا ليه الصفقة ضاعت؟',['أيوه، وبنراجعها كل شهر','أحيانًا','لا']]];
+const W={record:6,speed:5,follow:5,qualify:3,assign:2,loss:2};
+const FIX={
+ record:{n:'البيانات متفرقة',t:'Workflow',d:'اختاروا مكان واحد (CRM بسيط) يدخله كل Lead بمصدره وحالته والمسؤول عنه.',l:'اربطوا الموقع وواتساب بالـ CRM عشان التسجيل يبقى تلقائي.',h:'مين يشوف بيانات العملاء ومين يعدلها.',k:'نسبة الـ Leads المسجلة بالكامل'},
+ speed:{n:'أول رد متأخر',t:'Automation',d:'رسالة استلام فورية، وتنبيه للبياع، وتصعيد للمدير لو مفيش رد في الوقت المحدد.',l:'AI يجاوب الأسئلة المتكررة من معلومات الشركة المعتمدة فقط.',h:'الأسعار والخصومات وأي وعد للعميل.',k:'متوسط وقت أول رد'},
+ follow:{n:'المتابعة مش منتظمة',t:'Automation',d:'سلسلة متابعة بمواعيد ثابتة حسب مرحلة العميل، وتقف أول ما يرد أو يعتذر.',l:'AI يكتب مسودة الرسالة من تاريخ المحادثة، والبياع يراجعها.',h:'التفاوض والرد على الاعتراضات.',k:'نسبة الـ Leads اللي متابعتها في ميعادها'},
+ qualify:{n:'التأهيل من غير معايير موحدة',t:'Workflow',d:'اكتبوا 4 أو 5 أسئلة تأهيل، وعرّفوا العميل الجاهز والمؤجل وغير المناسب.',l:'AI يجمع الإجابات ويقترح تصنيف مع سبب واضح.',h:'استبعاد أي عميل نهائيًا.',k:'نسبة الـ Leads المؤهلة'},
+ assign:{n:'التوزيع مش واضح',t:'Automation',d:'قاعدة توزيع حسب التخصص والمنطقة وعدد العملاء المفتوحين عند كل بياع.',l:'راجعوا القاعدة كل شهر حسب نتائج كل بياع.',h:'الاستثناءات والعملاء الكبار.',k:'وقت وصول الـ Lead للبياع المناسب'},
+ loss:{n:'أسباب الخسارة مجهولة',t:'Workflow',d:'خانة إجبارية بسبب الخسارة من قائمة قصيرة قبل قفل أي صفقة.',l:'AI يلخص الأسباب المتكررة من المحادثات كل شهر.',h:'قرار تعديل السعر أو العرض أو الفريق.',k:'نسبة الصفقات الخاسرة بسبب مسجل'}};
+const FULL=Object.fromEntries(Object.keys(FIX).map(k=>[k,FIX[k].n]));
+const PART={record:'جزء من البيانات برّه الـ CRM',speed:'أول رد محتاج يبقى أسرع',qualify:'التأهيل بيختلف من بياع للتاني',loss:'أسباب الخسارة مش مسجلة كلها'};
+const DEF={name:'',sector:'خدمات واستشارات',cur:'جنيه',leads:'300',resp:'120',conv:'2',target:'2.5',deal:'25000',margin:'30',cost:'10000',record:1,follow:1,qualify:1,assign:1,loss:2};
+const IDS=['name','sector','cur','leads','resp','conv','target','deal','margin','cost'];
+let S={...DEF},old=null;
+
+$('sector').innerHTML=Object.keys(SEC).map(s=>`<option>${s}</option>`).join('');
+$('qs').innerHTML=Q.map(([k,t,o])=>`<fieldset><legend>${t}</legend>${o.map((x,i)=>`<label class="opt"><input type="radio" name="${k}" id="${k}-${i}" value="${i}">${x}</label>`).join('')}</fieldset>`).join('');
+
+const num=s=>{s=String(s).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/٫/g,'.').replace(/[,٬\s%]/g,'');return /^\d*\.?\d+$|^\d+\.$/.test(s)?+s:NaN};
+const f=(n,d=0)=>n.toLocaleString('en-US',{maximumFractionDigits:d});
+const money=n=>'\u2066'+f(Math.round(n))+'\u2069 '+S.cur;
+const set=(i,t)=>{$(i).textContent=t};
+let report='';
+
+const draw=()=>{
+ const v={};let ok=true;
+ for(const i of ['leads','resp','conv','target','deal','margin','cost']){
+  v[i]=num(S[i]);const pct=['conv','target','margin'].includes(i);
+  const good=v[i]>=0&&(!pct||v[i]<=100)&&!(['leads','deal','margin'].includes(i)&&v[i]===0);
+  $(i).classList.toggle('bad',!good);$(i).setAttribute('aria-invalid',!good);if(!good)ok=false;}
+ const isEx=IDS.every(i=>S[i]===DEF[i]);
+ $('sample').hidden=!isEx;
+ let lines=[];
+ if(ok){
+  const a=v.leads*v.conv/100,b=v.leads*v.target/100,ra=a*v.deal,rb=b*v.deal,ex=rb-ra,pr=ex*v.margin/100,net=pr-v.cost;
+  const unit=v.deal*v.margin/100,be=v.conv+v.cost/(v.leads*unit)*100,mx=Math.max(ra,rb,1);
+  $('extra').innerHTML=`${f(Math.round(ex))} <small>${S.cur} شهريًا</small>`;
+  set('extraNote',(isEx?'رقم المثال: ':'')+(ex>0?`إيرادات إضافية ممكنة لو التحويل وصل من ${f(v.conv,2)}% لـ ${f(v.target,2)}% بنفس عدد الـ Leads.`:'خلّي نسبة التحويل المستهدفة أعلى من الحالية عشان تشوف الفرصة.'));
+  set('revA',f(Math.round(ra)));set('revB',f(Math.round(rb)));
+  $('barA').style.height=ra/mx*70+'%';$('barB').style.height=rb/mx*70+'%';
+  set('oDeals',f(b-a,1));set('oProfit',money(pr));set('oNet',money(net));$('oNet').className=net<0?'neg':'';
+  set('oBreak',be>100?'أكتر من 100%':f(be,2)+'%');
+  set('verdict',ex<=0||!v.cost?'':net>=0?`السيستم يغطي تكلفته لو جاب ${f(v.cost/unit,1)} صفقة إضافية في الشهر، وهدفك ${f(b-a,1)}.`:`بالأرقام دي السيستم مش هيغطي تكلفته. محتاج ${f(v.cost/unit,1)} صفقة إضافية في الشهر، وهدفك ${f(b-a,1)}. ابدأ بحل أرخص أو راجع الهدف.`);
+  lines=[`الـ Leads: ${f(v.leads)} شهريًا، وأول رد بعد ${f(v.resp)} دقيقة`,`التحويل: ${f(v.conv,2)}% والهدف ${f(v.target,2)}%`,`متوسط الصفقة: ${money(v.deal)} بهامش ${f(v.margin,1)}%`,`إيرادات إضافية ممكنة: ${money(ex)} شهريًا`,`صافي الربح بعد تكلفة السيستم: ${money(net)} شهريًا`];
+ }else{
+  set('extra','—');set('extraNote','راجع الخانات المعلّمة بالأحمر: محتاجة رقم صحيح، والنسب من 0 لـ 100.');
+  for(const i of ['revA','revB','oDeals','oProfit','oNet','oBreak'])set(i,'—');$('oNet').className='';set('verdict','');
+  $('barA').style.height=$('barB').style.height='0';}
+
+ const g={speed:v.resp>60?2:v.resp>5?1:0};for(const [k] of Q)g[k]=S[k];
+ for(const k in PART)FIX[k].n=g[k]===1?PART[k]:FULL[k];
+ const list=Object.keys(W).filter(k=>g[k]>0).sort((x,y)=>g[y]*W[y]-g[x]*W[x]);
+ $('gaps').innerHTML=list.length?list.map(k=>{const x=FIX[k];return `<div class="gap"><div><h3>${x.n}</h3><span class="tag ${x.t==='Workflow'?'w':''}">${x.t==='Workflow'?'تعديل Workflow':'Automation بسيطة'}</span></div><dl><div><dt>ابدأ بـ</dt><dd>${x.d}</dd></div><div><dt>بعد ما يثبت</dt><dd>${x.l}</dd></div><div><dt>يفضل في إيد الإنسان</dt><dd>${x.h}</dd></div></dl></div>`}).join(''):'<div class="gap"><h3>مفيش فجوة واضحة في العملية</h3><p>الأغلب إن الفرصة في جودة الـ Leads أو العرض أو مهارة الإغلاق. ابدأ بمراجعة آخر 20 صفقة خسرتها.</p></div>';
+ const ag=g.record>0?['Multi-Agent؟ لسه بدري','الـ Agents محتاجة بيانات كاملة في مكان واحد. وحّد التسجيل الأول، وإلا السيستم هيكرر نفس الفوضى أسرع.']:list.length>=3?['Multi-Agent؟ ممكن، بس على مراحل','بياناتك جاهزة وعندك أكتر من فجوة. ابدأ بـ Automation واحدة، وقيس شهر، وبعدها قرر لو محتاج Agent.']:['Multi-Agent؟ غالبًا مش محتاجه','الفجوات قليلة، وحل بسيط ومحدد هيكفي بتكلفة وصيانة أقل.'];
+ set('agT',ag[0]);set('agP',ag[1]);
+
+ const top=list.slice(0,2),n=top.map(k=>FIX[k]);
+ const P=[
+  ['Diagnose','الأيام 1 إلى 7',['سجّل أرقام الأساس: وقت الرد، التحويل، متوسط الصفقة.','ارسم رحلة الـ Lead من أول رسالة لحد الإغلاق.',list.length?`أكّد السبب الأول على 20 حالة حقيقية: ${n[0].n}.`:'راجع آخر 20 صفقة خسرتها واكتب السبب.']],
+  ['Optimize','الأيام 8 إلى 16',n.length?n.map(x=>x.d):['اختار سبب الخسارة الأكثر تكرارًا وجرّب تعديل واحد عليه.']],
+  ['Train','الأيام 17 إلى 23',['درّب الفريق على الخطوات الجديدة بمحادثات حقيقية.',`اكتب بوضوح اللي محتاج موافقة بشرية: ${n.length?n[0].h:'الأسعار والخصومات.'}`,'حدد مسؤول واحد عن السيستم.']],
+  ['Track','الأيام 24 إلى 30',[...n.map(x=>`قيس: ${x.k}.`),'قارن التحويل بأرقام الأسبوع الأول، ولو دورة البيع أطول من شهر، قيس العملاء المؤهلين.','قرر: نكمل، نعدل، أو نوقف.']]];
+ $('plan').innerHTML=P.map(([t,d,l])=>`<section><h3><bdi>${t}</bdi><span>${d}</span></h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></section>`).join('');
+
+ const co=S.name.trim()||'شركتي';
+ $('prompt').value=[`عايز أبني أول نسخة من نظام إدارة مبيعات لـ ${co} (قطاع: ${S.sector}).`,'',
+  'الوضع الحالي:',...(lines.length?lines.slice(0,3):['(الأرقام لسه مش مكتملة)']).map(x=>'- '+x),...Q.map(([k,t,o])=>`- ${t} ${o[S[k]]}`),'',
+  'المشاكل بالأولوية:',...(list.length?list.map((k,i)=>`${i+1}. ${FIX[k].n}: ${FIX[k].d}`):['- مفيش فجوة واضحة في العملية، والتركيز على تحليل أسباب الخسارة.']),'',
+  'المطلوب في النسخة الأولى فقط:','- صفحة Leads فيها: الاسم، المصدر، المرحلة، المسؤول، تاريخ آخر تواصل، ميعاد المتابعة الجاية.',`- أسئلة تأهيل: ${SEC[S.sector]}.`,...(top.length?top.map(k=>`- حل لمشكلة "${FIX[k].n}".`):[]),`- Dashboard فيها: وقت أول رد، نسبة التحويل${n.map(x=>'، '+x.k).join('')}.`,'- سبب خسارة إجباري قبل قفل أي صفقة خاسرة.','',
+  'قواعد لازم تتطبق:','- أي سعر أو خصم أو وعد للعميل محتاج موافقة بشرية.','- الـ AI يجاوب من معلومات الشركة المعتمدة بس، ولو مش متأكد يحوّل لإنسان.','- صلاحيات مختلفة للبياع والمدير، وسجل لكل تعديل.','- العميل يقدر يوقف الرسائل في أي وقت.','- واجهة عربي RTL ومناسبة للموبايل، وابدأ ببيانات وهمية.','',
+  'قبل ما تبني، اسألني عن أي معلومة ناقصة، وبعدها اعرض عليا خطة قصيرة أوافق عليها.'].join('\n');
+ report=[`تقرير تشخيص نظام المبيعات: ${co}`,`القطاع: ${S.sector}`,'',...lines,'','الأولويات:',...(list.length?list.map((k,i)=>`${i+1}. ${FIX[k].n}`):['مفيش فجوة واضحة في العملية']),'',ag[0]].join('\n').replace(/[\u2066\u2069]/g,'');
+ $('prompt').value=$('prompt').value.replace(/[\u2066\u2069]/g,'');
+ document.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',ok&&v.conv>0&&Math.abs(v.target-Math.min(100,+(v.conv*b.dataset.g).toFixed(2)))<.001));
+};
+const fill=()=>{for(const i of IDS)$(i).value=S[i];for(const [k] of Q)$(k+'-'+S[k]).checked=true;draw()};
+const clean=d=>{const r={...DEF};if(d&&typeof d==='object'){for(const i of IDS)if(typeof d[i]==='string')r[i]=d[i];for(const [k] of Q)if([0,1,2].includes(d[k]))r[k]=d[k];if(!SEC[r.sector])r.sector=DEF.sector;if(![...$('cur').options].some(o=>o.value===r.cur))r.cur=DEF.cur}return r};
+const save=()=>{try{localStorage.setItem('sbd-diag',JSON.stringify(S))}catch{}};
+const change=()=>{old=null;set('reset','ابدأ من جديد');save();draw()};
+$('fields').addEventListener('input',e=>{S[e.target.id]=e.target.value;change()});
+$('qs').addEventListener('change',e=>{S[e.target.name]=+e.target.value;change()});
+document.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>{const c=num(S.conv);if(!(c>0))return;S.target=String(Math.min(100,+(c*b.dataset.g).toFixed(2)));$('target').value=S.target;change()}));
+$('reset').addEventListener('click',()=>{if(old){S=old;old=null;set('reset','ابدأ من جديد')}else{old={...S};S={...DEF};set('reset','رجّع أرقامي')}save();fill()});
+const copy=async(t,m,box)=>{try{await navigator.clipboard.writeText(t);set(m,'اتنسخ')}catch{if(box){box.focus();box.select();set(m,'النص متحدد، انسخه يدويًا')}else set(m,'النسخ مش متاح هنا. خد صورة للنتيجة بدل منه')}setTimeout(()=>set(m,''),4000)};
+$('cp').addEventListener('click',()=>copy($('prompt').value,'cpMsg',$('prompt')));
+$('cr').addEventListener('click',()=>copy(report,'crMsg'));
+const start=d=>{let s=d&&d.S;if(!s)try{s=JSON.parse(localStorage.getItem('sbd-diag'))}catch{}S=clean(s);fill()};
+const hot=window.claude?.hot;
+fill();
+hot?.snapshot?.(()=>({S}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
